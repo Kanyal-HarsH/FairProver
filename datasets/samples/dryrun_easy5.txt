@@ -1,0 +1,5 @@
+map Suc ([m..<m+n]) = [Suc m ..< Suc (m+n)]
+Pow A ∩ Pow B = Pow (A ∩ B)
+(A ⟶ B) ⟷ (¬A ∨ B)
+fst (x,y) = x
+Id_on A ⊆ Id

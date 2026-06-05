@@ -1,0 +1,40 @@
+⋀(x::real) (p::real). 0 < p \<and> p < 15 ⟹ p \<le> x \<and> x \<le> 15 ⟹ f x = abs (x - p) + abs (x - 15) + abs (x - p - 15) ⟹ 15 \<le> f x
+\<forall> x>0. f x x = x ⟹ \<forall> x>0. \<forall> y>0. f x y = f y x ⟹ \<forall> x>0. \<forall> y>0. (x + y) * f x y = y * (f x (x + y)) ⟹ f 14 52 = 364
+⋀(a::real) (b::real) (c::real) (d::real) (e::real) (f::real) (g::real). a + 4 * b + 9 * c + 16 * d + 25 * e + 36 * f + 49 * g = 1 ⟹ 4 * a + 9 * b + 16 * c + 25 * d + 36 * e + 49 * f + 64 * g = 12 ⟹ 9 * a + 16 * b + 25 * c + 36 * d + 49 * e + 64 * f + 81 * g = 123 ⟹ 16 * a + 25 * b + 36 * c + 49 * d + 64 * e + 81 * f + 100 * g = 334
+⋀(a::real) (b::real) (x::real) (y::real). a * x + b * y = 3 ⟹ a * x^2 + b * y^2 = 7 ⟹ a * x^3 + b * y^3 = 16 ⟹ a * x^4 + b * y^4 = 42 ⟹ a * x^5 + b * y^5 = 20
+⋀(a::rat) (b::rat) (c::rat) (m::real) (n::real). 0 < m \<and> 0 < n ⟹ m^3 = 2 ⟹ n^3 = 4 ⟹ real_of_rat a + real_of_rat b * m + real_of_rat c * n = 0 ⟹ a = 0 \<and> b = 0 \<and> c = 0
+⋀(a::real) (b::real) (n::nat). 0 < a \<and> 0 < b ⟹ 0 < n ⟹ ((a + b) / 2)^n \<le> (a^n + b^n) / 2
+⋀(r::real). r powr (1 / 3) + 1 / r powr (1 / 3) = 3 ⟹ r^3 + 1 / r^3 = 5778
+\<exists> a b. a \<notin> \<rat> \<and> b \<notin> \<rat> \<and> a^b \<in> \<rat>
+⋀(x::real) (y::real) (z::real). 0 < x \<and> 0 < y \<and> 0 < z ⟹ x + 1/y = 4 ⟹ y + 1/z = 1 ⟹ z + 1/x = 7/3 ⟹ x*y*z = 1
+⋀(m::nat). m>0 ⟹ \<exists> n. (n>0) \<and> m * n \<le> m + n
+⋀(a::rat). (\<Sum> k\<in>{x::real. (floor x) * (x - (floor x)) = a * x^2}. k) = 420 ⟹ (a1,a2) = quotient_of a ⟹ a1 + a2 = 929
+(\<Sum> k\<in>{1..<21}. ln (3^(k^2)) / ln (5^k)) * (\<Sum> k \<in>{1..<101}. ln (25^k) / ln (9^k))= 21000
+\<forall>x>0. \<forall>y>0. f (x * y) = f x + f y ⟹ \<forall>p. prime p \<longrightarrow> f (of_nat p) = p ⟹ f (25 / 11) < 0
+card {x ::real. 0 \<le> x \<and> x \<le> pi \<and> sin (pi / 2 * cos x) = cos (pi / 2 * sin x)} = 2
+⋀(n::nat). \<forall> n. f n = (\<Sum> k\<in> {k::nat. k dvd n}. 1) / (n powr (1 / 3)) ⟹ \<forall> p \<noteq> n. f p < f n ⟹ n = 2520
+(\<Prod> k<7. (2^(2^k) + 3^(2^k))) = (3::nat)^128 - 2^128
+⋀(t::real). ((2 powr t - 3 * t) * t) / (4 powr t) \<le> 1 / 12
+⋀(n::nat). 9 \<le> n ⟹ \<exists>x::nat. (real_of_nat x)^2 = (fact (n + 2) - fact (n + 1)) / fact n
+⋀(x::real). x^2 - 14 * x + 3 \<ge> 7^2 - 14 * 7 + 3
+⋀(a::real). a = 8 ⟹ (16 * (a^2) powr (1 / 3)) powr (1 / 3) = 4
+⋀(m::real) (b::real). m * 7 + b = -1 ⟹ m * (-1) + b = 7 ⟹ m + b = 5
+bij \<sigma> ⟹ (Hilbert_Choice.inv \<sigma>) 2 = 10 ⟹ (Hilbert_Choice.inv \<sigma>) 10 = 1 ⟹ (Hilbert_Choice.inv \<sigma>) 1 = 2 ⟹ \<sigma> (\<sigma> 10) = 1
+⋀(x::real). 0 \<le> x ⟹ sqrt (60 * x) * sqrt (12 * x) * sqrt (63 * x) = 36 * x * sqrt (35 * x)
+⋀(v::complex) (i::complex) (z::complex). v = i * z ⟹ v = 1 + \<i> ⟹ z = 2 - \<i> ⟹ i = 1/5 + 3/5 * \<i>
+⋀(a::real) (d::real). (\<Sum> k<5. (a + k * d)) = 70 ⟹ (\<Sum> k <10. (a + k * d)) = 210 ⟹ a = 42/5
+\<forall> x. f x = 2 * x - 3 ⟹ \<forall> x. g x = x + 1 ⟹ g (f 5 - 1) = 7
+⋀(a::real) (b::real). a^2 * b^3 = 32 / 27 ⟹ a / b^3 = 27 / 4 ⟹ a + b = 8 / 3
+⋀(s::real) (t::real). s = 9 - 2 * t ⟹ t = 3 * s + 1 ⟹ s = 1 \<and> t = 4
+\<forall> n. a (n + 2) - a (n + 1) = a (n + 1) - a n ⟹ a 1 = 2 / 3 ⟹ a 9 = 4 / 5 ⟹ a 5 = 11 / 15
+⋀(a::real) (b::real). 2 powr a = 32 ⟹ a powr b = 125 ⟹ b powr a = 243
+(\<Sum> k<101. 2^k) mod 7 = (3::nat)
+⋀(n::nat). n mod 5 = 3 ⟹ (2 * n) mod 5 = 1
+(5^30) mod 7 = (1::nat)
+⋀(b::int). 0\<le>b ⟹ b<11^2 ⟹ [b * 24 = 1] (mod (11^2)) ⟹ b = 116
+⋀(n::nat). (3 * n) mod 2 = 11 ⟹ n mod 11 = 8
+54 mod 6 = (0::nat)
+194 mod 11 = (7::nat)
+(29^13 - 5^13) mod 7 = (3::nat)
+⋀(a::nat) (b::nat). a>0 \<and> b>0 ⟹ \<exists> k > 0. 2^k = (a + b^2) * (b + a^2) ⟹ a = 1
+⋀(m::nat) (n::nat). \<forall> x. f x = 4^x + 6^x + 9^x ⟹ 0 < m \<and> 0 < n ⟹ m \<le> n ⟹ f (2^m) dvd f (2^n)

@@ -1,0 +1,7 @@
+goal,success,depth,elapsed_s,model,timeout,use_calls,steps_len
+finite {xs::('a::finite) list. length xs = n},False,1,653.3549256324768,gemini:gemini-3-flash-preview,False,67,1
+b \<^bold>< a \<Longrightarrow> a \<^bold>* b = b,False,1,91.23563480377197,gemini:gemini-3-flash-preview,False,78,1
+\<lbrakk>disjnt X Y; Z \<subseteq> Y\<rbrakk> \<Longrightarrow> disjnt X Z,False,1,683.8001098632812,gemini:gemini-3-flash-preview,False,83,1
+A \<subseteq> B \<Longrightarrow> (\<And>x. x \<in> A \<Longrightarrow> P x \<longrightarrow> Q x) \<Longrightarrow> A \<inter> Collect P \<subseteq> B \<inter> Collect Q,True,1,37.18964433670044,gemini:gemini-3-flash-preview,False,87,2
+(\<And>x. x \<in> set xs \<Longrightarrow> f x = id) \<Longrightarrow> fold f xs = id,True,1,50.880898237228394,gemini:gemini-3-flash-preview,False,98,2
+n \<noteq> 0 \<longleftrightarrow> 0 < n,False,2,120.5677707195282,gemini:gemini-3-flash-preview,False,116,2

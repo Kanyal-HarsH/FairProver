@@ -1,0 +1,6 @@
+goal,success,elapsed_s,mode,model,outline_chars,fills,failed_holes,had_sorry,verified_ok
+sym r ⟹ sym (r⁻¹),False,11.8711,auto,gemini:gemini-3-flash-preview,0,0,0,False,True
+n ≤ m ⟶ n ≤ m * k + m,False,13.0299,auto,gemini:gemini-3-flash-preview,0,0,0,False,True
+n ≤ m ⟶ m - n + n = m,False,1949.1631,auto,gemini:gemini-3-flash-preview,87,0,0,True,True
+abs (a+b) ≤ abs a + abs b,False,108.9636,auto,gemini:gemini-3-flash-preview,80,0,0,True,True
+min a b + max a b = a + b,False,22.8272,auto,gemini:gemini-3-flash-preview,0,0,0,False,True

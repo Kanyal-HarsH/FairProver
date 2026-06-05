@@ -1,0 +1,6 @@
+goal,success,depth,elapsed_s,model,timeout,use_calls,steps_len
+(f = g) âŸ· (âˆ€x. f x = g x),False,1,72.76749324798584,gemini:gemini-3-flash-preview,False,71,1
+x âˆˆ (A âˆª B) âŸ· (x âˆˆ A âˆ¨ x âˆˆ B),False,1,53.78193402290344,gemini:gemini-3-flash-preview,False,82,1
+Id_on A âŠ† Id,False,1,60.5755934715271,gemini:gemini-3-flash-preview,False,93,1
+max (m::nat) n + k = max (m + k) (n + k),True,1,22.111938953399658,gemini:gemini-3-flash-preview,False,96,2
+((a::int) - b) + c = a + (c - b),True,1,31.98969054222107,gemini:gemini-3-flash-preview,False,99,2

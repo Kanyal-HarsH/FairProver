@@ -1,0 +1,8 @@
+(A --> B) <-> (~A | B)
+(A --> B) --> (~B --> ~A)
+(f = g) <-> (ALL x. f x = g x)
+(ALL x:A. P x & Q x) <-> ((ALL x:A. P x) & (ALL x:A. Q x))
+(EX x. P x | Q x) <-> ((EX x. P x) | (EX x. Q x))
+(P --> Q) <-> (~ P | Q)
+sym r ==> sym (r^-1)
+n <= m --> n <= m * k + m

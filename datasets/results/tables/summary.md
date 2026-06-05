@@ -1,0 +1,21 @@
+| suite | config | n | solved | pass_rate | median_time_s | median_isa_calls_solved |
+|---|---|---|---|---|---|---|
+| b0_easy20 | rerank_off__sledge_on__model_gemini_gemini-3-flash-preview | 20 | 20 | 100.0% | 41.9 | 40 |
+| b0_easy20 | rerank_on__sledge_on__model_gemini_gemini-3-flash-preview | 20 | 20 | 100.0% | 28.7 | 38 |
+| b0_easy20_shard0 | rerank_off__sledge_on__model_gemini_gemini-3-flash-preview | 30 | 29 | 96.7% | 31.9 | 17 |
+| b0_easy20_shard1 | rerank_off__sledge_on__model_gemini_gemini-3-flash-preview | 30 | 29 | 96.7% | 37.2 | 23 |
+| b0_hard20 | rerank_off__sledge_on__model_gemini_gemini-3-flash-preview | 20 | 5 | 25.0% | 285.1 | 57 |
+| b0_mid20 | rerank_off__sledge_on__model_gemini_gemini-3-flash-preview | 20 | 15 | 75.0% | 41.5 | 44 |
+| b0_mid20 | rerank_on__sledge_on__model_gemini_gemini-3-flash-preview | 20 | 15 | 75.0% | 29.4 | 44 |
+| b0_mid20_shard0 | rerank_off__sledge_on__model_gemini_gemini-3-flash-preview | 10 | 7 | 70.0% | 42.1 | 21 |
+| b0_mid20_shard1 | rerank_off__sledge_on__model_gemini_gemini-3-flash-preview | 10 | 8 | 80.0% | 32.6 | 25 |
+| b0_minif2f_test40 | rerank_off__sledge_on__model_gemini_gemini-3-flash-preview | 40 | 1 | 2.5% | 255.6 | 113 |
+| c1_hard_c0fail15 | rerank_on__sledge_on__model_gemini_gemini-3-flash-preview | 15 | 5 | 33.3% | 62.7 | 77 |
+| c2_probe1 | rerank_on__sledge_on__model_gemini_gemini-3-flash-preview | 1 | 0 | 0.0% | 90.7 | - |
+| dryrun_easy5 | rerank_off__sledge_on__model_gemini-3-flash-preview | 5 | 5 | 100.0% | 39.4 | 18 |
+| library20_shard0 | rerank_off__sledge_on__model_gemini_gemini-3-flash-preview | 10 | 4 | 40.0% | 77.1 | 88 |
+| library20_shard0 | rerank_on__sledge_on__model_gemini_gemini-3-flash-preview | 10 | 0 | 0.0% | 120.9 | - |
+| library20_shard1 | rerank_off__sledge_on__model_gemini_gemini-3-flash-preview | 10 | 6 | 60.0% | 71.8 | 82 |
+| library20_shard1 | rerank_on__sledge_on__model_gemini_gemini-3-flash-preview | 10 | 3 | 30.0% | 128.6 | 209 |
+| putnam10_shard0 | rerank_off__sledge_on__model_gemini_gemini-3-flash-preview | 5 | 0 | 0.0% | 66.3 | - |
+| putnam10_shard1 | rerank_off__sledge_on__model_gemini_gemini-3-flash-preview | 5 | 0 | 0.0% | 61.0 | - |

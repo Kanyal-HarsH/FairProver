@@ -1,0 +1,6 @@
+goal,success,depth,elapsed_s,model,timeout,use_calls,steps_len
+(A âŸ¶ B) âŸ· (Â¬A âˆ¨ B),False,1,66.28779745101929,gemini:gemini-3-flash-preview,False,75,1
+Pow A âˆ© Pow B = Pow (A âˆ© B),False,1,60.87894797325134,gemini:gemini-3-flash-preview,False,87,1
+(r O s) O t = r O (s O t),True,1,32.77517604827881,gemini:gemini-3-flash-preview,False,91,2
+length (zip xs ys) = min (length xs) (length ys),True,1,33.57841086387634,gemini:gemini-3-flash-preview,False,94,2
+m â‰¤ max (m::nat) n,False,1,49.20654034614563,gemini:gemini-3-flash-preview,False,103,1

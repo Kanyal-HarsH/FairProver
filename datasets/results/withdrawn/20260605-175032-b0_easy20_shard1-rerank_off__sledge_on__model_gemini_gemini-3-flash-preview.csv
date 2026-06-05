@@ -1,0 +1,11 @@
+goal,success,depth,elapsed_s,model,timeout,use_calls,steps_len
+(A âŸ¶ B) âŸ¶ (Â¬B âŸ¶ Â¬A),False,1,67.22834253311157,gemini:gemini-3-flash-preview,False,13,1
+Pow A âŠ† Pow B âŸ· A âŠ† B,False,1,67.00709223747253,gemini:gemini-3-flash-preview,False,26,1
+{xâˆˆA. P x âˆ§ Q x} = {xâˆˆA. P x} âˆ© {xâˆˆA. Q x},False,1,52.91580510139465,gemini:gemini-3-flash-preview,False,39,1
+converse Id = Id,True,1,26.714797496795654,gemini:gemini-3-flash-preview,False,42,2
+r O Id = r,True,1,24.412062406539917,gemini:gemini-3-flash-preview,False,45,2
+map f (concat xss) = concat (map (map f) xss),True,1,42.06695508956909,gemini:gemini-3-flash-preview,False,56,2
+(m::nat) â‰¤ n âŸ¶ m â‰¤ n + k,False,1,53.94703483581543,gemini:gemini-3-flash-preview,False,69,1
+(m::nat) * (n + k) = m*n + m*k,True,1,44.583722829818726,gemini:gemini-3-flash-preview,False,80,2
+map Suc ([m..<m+n]) = [Suc m ..< Suc (m+n)],True,1,44.66762161254883,gemini:gemini-3-flash-preview,False,91,2
+"fst (x,y) = x",True,1,24.95319175720215,gemini:gemini-3-flash-preview,False,94,2

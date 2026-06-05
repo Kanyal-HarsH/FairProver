@@ -1,0 +1,9 @@
+goal,success,elapsed_s,mode,model,outline_chars,fills,failed_holes,had_sorry,verified_ok
+(A --> B) <-> (~A | B),False,666.5640,auto,gemini:gemini-3-flash-preview,78,0,0,True,True
+(A --> B) --> (~B --> ~A),False,13.5475,auto,gemini:gemini-3-flash-preview,0,0,0,False,True
+(f = g) <-> (ALL x. f x = g x),False,13.4834,auto,gemini:gemini-3-flash-preview,0,0,0,False,True
+(ALL x:A. P x & Q x) <-> ((ALL x:A. P x) & (ALL x:A. Q x)),False,14.9174,auto,gemini:gemini-3-flash-preview,0,0,0,False,True
+(EX x. P x | Q x) <-> ((EX x. P x) | (EX x. Q x)),False,13.0561,auto,gemini:gemini-3-flash-preview,0,0,0,False,True
+(P --> Q) <-> (~ P | Q),False,13.4210,auto,gemini:gemini-3-flash-preview,0,0,0,False,True
+sym r ==> sym (r^-1),False,73.6285,auto,gemini:gemini-3-flash-preview,54,0,0,False,False
+n <= m --> n <= m * k + m,False,113.9274,auto,gemini:gemini-3-flash-preview,82,0,0,True,True

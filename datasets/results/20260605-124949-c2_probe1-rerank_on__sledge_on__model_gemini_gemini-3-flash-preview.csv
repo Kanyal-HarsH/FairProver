@@ -1,0 +1,2 @@
+goal,success,depth,elapsed_s,model,timeout,use_calls,steps_len
+﻿rev (rev xs) = xs,False,1,90.71282458305359,gemini:gemini-3-flash-preview,False,14,1

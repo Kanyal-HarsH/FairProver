@@ -1,0 +1,8 @@
+goal,success,depth,elapsed_s,model,timeout,use_calls,steps_len
+- sum_list (map f xs) = sum_list (map (uminus \<circ> f) xs),False,2,136.5767273902893,gemini:gemini-3-flash-preview,False,19,2
+(ListMem x xs) = (x \<in> set xs),True,1,58.6963746547699,gemini:gemini-3-flash-preview,False,30,2
+a \<noteq> 0 \<Longrightarrow> gcd a b \<le> a,False,1,80.87503147125244,gemini:gemini-3-flash-preview,False,43,1
+(xs @ ys = zs) = (xs = take (length xs) zs \<and> ys = drop (length xs) zs),True,1,48.60306167602539,gemini:gemini-3-flash-preview,False,55,2
+lcm a a = normalize a,False,1,672.7007265090942,gemini:gemini-3-flash-preview,True,68,2
+inj_on f A \<Longrightarrow> y \<notin> f ` A \<Longrightarrow> inj_on (f(x := y)) A,True,1,85.16292381286621,gemini:gemini-3-flash-preview,False,82,2
+"map_of xs k = Some y \<Longrightarrow> (k, y) \<in> set xs",True,1,132.00734996795654,gemini:gemini-3-flash-preview,False,95,2

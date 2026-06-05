@@ -1,0 +1,20 @@
+- sum_list (map f xs) = sum_list (map (uminus \<circ> f) xs)
+max x bot = x
+finite {xs::('a::finite) list. length xs = n}
+(ListMem x xs) = (x \<in> set xs)
+x \<le> y \<Longrightarrow> \<not> x < y \<longleftrightarrow> x = y
+b \<^bold>< a \<Longrightarrow> a \<^bold>* b = b
+a \<noteq> 0 \<Longrightarrow> gcd a b \<le> a
+m \<le> n \<longleftrightarrow> m < n \<or> m = n
+\<lbrakk>disjnt X Y; Z \<subseteq> Y\<rbrakk> \<Longrightarrow> disjnt X Z
+(xs @ ys = zs) = (xs = take (length xs) zs \<and> ys = drop (length xs) zs)
+takeWhile P (map f xs) = map f (takeWhile (P \<circ> f) xs)
+A \<subseteq> B \<Longrightarrow> (\<And>x. x \<in> A \<Longrightarrow> P x \<longrightarrow> Q x) \<Longrightarrow> A \<inter> Collect P \<subseteq> B \<inter> Collect Q
+lcm a a = normalize a
+trans r \<longleftrightarrow> (\<forall>x y z. (x, y) \<in> r \<longrightarrow> (y, z) \<in> r \<longrightarrow> (x, z) \<in> r)
+(\<And>x. x \<in> set xs \<Longrightarrow> f x = id) \<Longrightarrow> fold f xs = id
+inj_on f A \<Longrightarrow> y \<notin> f ` A \<Longrightarrow> inj_on (f(x := y)) A
+a \<squnion> b \<le> x \<Longrightarrow> (a \<le> x \<Longrightarrow> b \<le> x \<Longrightarrow> P) \<Longrightarrow> P
+n \<noteq> 0 \<longleftrightarrow> 0 < n
+map_of xs k = Some y \<Longrightarrow> (k, y) \<in> set xs
+asymp_on A R \<Longrightarrow> antisymp_on A R

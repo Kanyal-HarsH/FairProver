@@ -1,0 +1,21 @@
+goal,success,depth,elapsed_s,model,timeout,use_calls,steps_len
+(∀x∈A. P x ∧ Q x) ⟷ ((∀x∈A. P x) ∧ (∀x∈A. Q x)),True,1,24.969743728637695,gemini:gemini-3-flash-preview,False,4,2
+(∃x. P x ∨ Q x) ⟷ ((∃x. P x) ∨ (∃x. Q x)),True,1,26.210611581802368,gemini:gemini-3-flash-preview,False,8,2
+(P ⟶ Q) ⟷ (¬ P ∨ Q),True,1,27.233919858932495,gemini:gemini-3-flash-preview,False,11,2
+(P ⟶ (Q ⟶ R)) ⟷ ((P ∧ Q) ⟶ R),True,1,26.49895477294922,gemini:gemini-3-flash-preview,False,15,2
+(∀x. P x) ⟶ (∀y. P y),True,1,18.048946619033813,gemini:gemini-3-flash-preview,False,18,2
+(A - B) ∪ (A ∩ B) = A,True,1,30.9197199344635,gemini:gemini-3-flash-preview,False,22,2
+finite A ⟹ finite B ⟹ (A ⊆ B ⟶ card A ≤ card B),True,1,45.18542170524597,gemini:gemini-3-flash-preview,False,33,2
+finite A ⟹ finite B ⟹ card (A ∪ B) ≤ card A + card B,True,1,60.140952825546265,gemini:gemini-3-flash-preview,False,44,2
+inj_on f A ⟹ finite A ⟹ card (f ` A) = card A,True,1,50.34572744369507,gemini:gemini-3-flash-preview,False,56,2
+(f ` (A ∩ B)) ⊆ (f ` A ∩ f ` B),True,1,25.44170379638672,gemini:gemini-3-flash-preview,False,60,2
+sym r ⟹ sym (r⁻¹),False,1,56.844096660614014,gemini:gemini-3-flash-preview,False,73,1
+drop (length xs) xs = [],True,1,24.099600791931152,gemini:gemini-3-flash-preview,False,76,2
+sum_list (xs @ ys) = sum_list xs + sum_list ys,True,1,25.234224319458008,gemini:gemini-3-flash-preview,False,79,2
+n ≤ m ⟶ n ≤ m * k + m,False,2,705.1593890190125,gemini:gemini-3-flash-preview,False,99,2
+n ≤ m ⟶ m - n + n = m,False,2,134.01677703857422,gemini:gemini-3-flash-preview,False,127,2
+abs (a+b) ≤ abs a + abs b,False,1,63.87940502166748,gemini:gemini-3-flash-preview,False,140,1
+min a b + max a b = a + b,False,1,650.2784373760223,gemini:gemini-3-flash-preview,False,145,1
+(a::nat) ≤ b ⟶ a + c ≤ b + c,True,1,33.95996308326721,gemini:gemini-3-flash-preview,False,148,2
+"snd (a,b) = b",True,1,26.361721992492676,gemini:gemini-3-flash-preview,False,151,2
+map_option f None = None,True,1,27.816333532333374,gemini:gemini-3-flash-preview,False,154,2

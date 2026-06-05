@@ -1,0 +1,15 @@
+(∃x. P x ∧ (Q x ⟶ R x)) ⟶ ((∃x. P x ∧ Q x) ⟶ (∃x. R x))
+finite A ⟹ card {x∈A. P x ∧ Q x} + card {x∈A. P x ∧ ¬ Q x} = card {x∈A. P x}
+finite A ⟹ sum (λx. (if P x then (1::nat) else 0)) A = card {x∈A. P x}
+finite A ⟹ card (A ∩ B) = card A - card (A - B)
+finite A ⟹ card (A ∪ B) + card (A ∩ B) = card A + card B
+finite A ⟹ card (SIGMA x∈A. F x) = sum (λx. card (F x)) A
+finite A ⟹ finite B ⟹ (A ⊆ B) ⟷ (card A = card (A ∩ B))
+Range (converse r) = Domain r
+f ∘ (λx. x) = f
+map f (drop n xs) = drop n (map f xs)
+nth (xs @ ys) i = nth xs i ⟷ i < length xs
+length (takeWhile P xs) + length (dropWhile P xs) = length xs
+rotate (i + j) xs = rotate i (rotate j xs)
+map snd (zip xs ys) = take (min (length xs) (length ys)) ys
+(map Suc [m..<n]) = [Suc m ..< Suc n]

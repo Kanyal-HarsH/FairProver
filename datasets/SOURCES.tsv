@@ -1,0 +1,11 @@
+source	version	url	local_file	sha256	count	fetched_at	license
+miniF2F (Isabelle split, test)	upstream@01540b6 extraction	https://github.com/openai/miniF2F	mini_f2f/mini_f2f_test.txt	9a9f3f273b8ee37dad6934491ec1246d1d0e3c2eb4edd07d1670caef10f48833	244	shipped-in-repo	MIT/Apache-2.0 (per upstream)
+miniF2F (Isabelle split, validation)	upstream@01540b6 extraction	https://github.com/openai/miniF2F	mini_f2f/mini_f2f_validation.txt	c9d70635087f58976cfdf4809246684f45ad3b4db76633d72d7bbda369464bea	244	shipped-in-repo	MIT/Apache-2.0 (per upstream)
+PutnamBench (Isabelle)	upstream@01540b6 extraction	https://github.com/TrishulLab/PutnamBench	putnambench/putnambench_goals.txt	dd1157fc2c5309793377a39c4c817d4d78d280f6f9bf220dadd8d78b69c3a45b	640	shipped-in-repo	per upstream
+synthetic HOL easy	upstream@01540b6	https://github.com/zhehou/llm-isabelle	hol_main_easy_goals.txt	9ec79089d7d30d00e65b4535f909c3013d48abe8453353ca3f2ca0a3f0f46c47	2900	shipped-in-repo	repo LICENSE
+synthetic HOL mid	upstream@01540b6	https://github.com/zhehou/llm-isabelle	hol_main_mid_goals.txt	d13b80812413612c42ad8fc8bce593e5e03450acf3cbdc4899b3eb4d64118822	5000	shipped-in-repo	repo LICENSE
+synthetic HOL hard	upstream@01540b6	https://github.com/zhehou/llm-isabelle	hol_main_hard_goals.txt	8330467273cf374750ed8d654be36020ac506592d602d1a8869d0f139779bb0a	23000 (22460 unique)	shipped-in-repo	repo LICENSE
+synthetic HOL easy test	upstream@01540b6	https://github.com/zhehou/llm-isabelle	hol_main_easy_goals_test.txt	c9a3415461628cd6eaebcf82b39f7bf9d124434d95160d1452440299f7a29e8a	100	shipped-in-repo	repo LICENSE
+synthetic HOL mid test	upstream@01540b6	https://github.com/zhehou/llm-isabelle	hol_main_mid_goals_test.txt	41fd6da2422198f8159422c55b73e958a6081cbe92969c32284c9c6e42148c46	100	shipped-in-repo	repo LICENSE
+synthetic HOL hard test	upstream@01540b6	https://github.com/zhehou/llm-isabelle	hol_main_hard_goals_test.txt	cf380285387c3f9bd989d7565c3cafc4200414dba518b30c5459d37250687124	100	shipped-in-repo	repo LICENSE
+Archive of Formal Proofs	afp-2026-06-04	https://www.isa-afp.org/release/afp-current.tar.gz	E:/afp/afp-2026-06-04 (external)	n/a (980 entries; registered as Isabelle component)	980 entries	2026-06-05	BSD/LGPL per entry

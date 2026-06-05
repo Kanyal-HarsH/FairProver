@@ -1,0 +1,11 @@
+goal,success,depth,elapsed_s,model,timeout,use_calls,steps_len
+(∀x∈A. P x ∧ Q x) ⟷ ((∀x∈A. P x) ∧ (∀x∈A. Q x)),True,1,26.828938722610474,gemini:gemini-3-flash-preview,False,4,2
+(P ⟶ Q) ⟷ (¬ P ∨ Q),True,1,37.3778920173645,gemini:gemini-3-flash-preview,False,7,2
+(∀x. P x) ⟶ (∀y. P y),True,1,35.16033363342285,gemini:gemini-3-flash-preview,False,10,2
+finite A ⟹ finite B ⟹ (A ⊆ B ⟶ card A ≤ card B),True,1,48.52484703063965,gemini:gemini-3-flash-preview,False,21,2
+inj_on f A ⟹ finite A ⟹ card (f ` A) = card A,True,1,46.87703561782837,gemini:gemini-3-flash-preview,False,32,2
+sym r ⟹ sym (r⁻¹),False,1,64.71947073936462,gemini:gemini-3-flash-preview,False,45,1
+sum_list (xs @ ys) = sum_list xs + sum_list ys,True,1,28.273454189300537,gemini:gemini-3-flash-preview,False,48,2
+n ≤ m ⟶ m - n + n = m,False,2,745.39501786232,gemini:gemini-3-flash-preview,False,76,2
+min a b + max a b = a + b,False,2,771.349152803421,gemini:gemini-3-flash-preview,True,111,3
+"snd (a,b) = b",True,1,23.317265510559082,gemini:gemini-3-flash-preview,False,114,2

@@ -1,0 +1,16 @@
+goal,success,depth,elapsed_s,model,timeout,use_calls,steps_len
+(∃x. P x ∧ (Q x ⟶ R x)) ⟶ ((∃x. P x ∧ Q x) ⟶ (∃x. R x)),False,1,66.19404768943787,gemini:gemini-3-flash-preview,False,7,1
+finite A ⟹ card {x∈A. P x ∧ Q x} + card {x∈A. P x ∧ ¬ Q x} = card {x∈A. P x},False,1,71.01332950592041,gemini:gemini-3-flash-preview,False,14,1
+finite A ⟹ sum (λx. (if P x then (1::nat) else 0)) A = card {x∈A. P x},False,1,436.2342953681946,gemini:gemini-3-flash-preview,False,20,1
+finite A ⟹ card (A ∩ B) = card A - card (A - B),False,1,70.69073224067688,gemini:gemini-3-flash-preview,False,27,1
+finite A ⟹ card (A ∪ B) + card (A ∩ B) = card A + card B,False,1,60.481757402420044,gemini:gemini-3-flash-preview,False,31,1
+finite A ⟹ card (SIGMA x∈A. F x) = sum (λx. card (F x)) A,False,1,60.91804814338684,gemini:gemini-3-flash-preview,False,40,1
+finite A ⟹ finite B ⟹ (A ⊆ B) ⟷ (card A = card (A ∩ B)),False,1,641.5457181930542,gemini:gemini-3-flash-preview,False,43,1
+Range (converse r) = Domain r,True,1,32.41414475440979,gemini:gemini-3-flash-preview,False,46,2
+f ∘ (λx. x) = f,False,1,62.66422486305237,gemini:gemini-3-flash-preview,False,49,1
+map f (drop n xs) = drop n (map f xs),True,1,96.54225039482117,gemini:gemini-3-flash-preview,False,60,2
+nth (xs @ ys) i = nth xs i ⟷ i < length xs,False,1,61.19925284385681,gemini:gemini-3-flash-preview,False,66,1
+length (takeWhile P xs) + length (dropWhile P xs) = length xs,True,1,58.47013187408447,gemini:gemini-3-flash-preview,False,77,2
+rotate (i + j) xs = rotate i (rotate j xs),True,1,58.41633152961731,gemini:gemini-3-flash-preview,False,88,2
+map snd (zip xs ys) = take (min (length xs) (length ys)) ys,False,1,66.79043650627136,gemini:gemini-3-flash-preview,False,89,1
+(map Suc [m..<n]) = [Suc m ..< Suc n],True,1,53.86322283744812,gemini:gemini-3-flash-preview,False,100,2

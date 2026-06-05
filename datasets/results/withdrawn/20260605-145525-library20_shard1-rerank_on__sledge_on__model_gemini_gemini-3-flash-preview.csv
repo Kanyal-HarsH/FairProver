@@ -1,0 +1,8 @@
+goal,success,depth,elapsed_s,model,timeout,use_calls,steps_len
+max x bot = x,False,1,128.0375542640686,gemini:gemini-3-flash-preview,False,106,1
+x \<le> y \<Longrightarrow> \<not> x < y \<longleftrightarrow> x = y,False,1,124.04157495498657,gemini:gemini-3-flash-preview,True,118,2
+m \<le> n \<longleftrightarrow> m < n \<or> m = n,False,1,126.69840812683105,gemini:gemini-3-flash-preview,False,125,1
+takeWhile P (map f xs) = map f (takeWhile (P \<circ> f) xs),True,1,112.42943978309631,gemini:gemini-3-flash-preview,False,136,2
+"trans r \<longleftrightarrow> (\<forall>x y z. (x, y) \<in> r \<longrightarrow> (y, z) \<in> r \<longrightarrow> (x, z) \<in> r)",True,1,125.81044960021973,gemini:gemini-3-flash-preview,False,149,2
+a \<squnion> b \<le> x \<Longrightarrow> (a \<le> x \<Longrightarrow> b \<le> x \<Longrightarrow> P) \<Longrightarrow> P,False,1,116.34323930740356,gemini:gemini-3-flash-preview,False,162,1
+asymp_on A R \<Longrightarrow> antisymp_on A R,True,1,165.4874062538147,gemini:gemini-3-flash-preview,False,173,2

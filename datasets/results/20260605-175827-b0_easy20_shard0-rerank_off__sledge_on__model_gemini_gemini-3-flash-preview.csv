@@ -1,0 +1,11 @@
+goal,success,depth,elapsed_s,model,timeout,use_calls,steps_len
+(A ⟶ B) ⟷ (¬A ∨ B),True,1,23.165941953659058,gemini:gemini-3-flash-preview,False,3,2
+(f = g) ⟷ (∀x. f x = g x),True,1,26.513303518295288,gemini:gemini-3-flash-preview,False,7,2
+Pow A ∩ Pow B = Pow (A ∩ B),True,1,26.064247846603394,gemini:gemini-3-flash-preview,False,10,2
+x ∈ (A ∪ B) ⟷ (x ∈ A ∨ x ∈ B),True,1,32.187416076660156,gemini:gemini-3-flash-preview,False,13,2
+(r O s) O t = r O (s O t),True,1,39.38221216201782,gemini:gemini-3-flash-preview,False,17,2
+Id_on A ⊆ Id,True,1,37.40905570983887,gemini:gemini-3-flash-preview,False,22,2
+length (zip xs ys) = min (length xs) (length ys),True,1,38.885164737701416,gemini:gemini-3-flash-preview,False,26,2
+max (m::nat) n + k = max (m + k) (n + k),True,1,27.104843616485596,gemini:gemini-3-flash-preview,False,30,2
+m ≤ max (m::nat) n,True,1,28.923967361450195,gemini:gemini-3-flash-preview,False,33,2
+((a::int) - b) + c = a + (c - b),True,1,24.48178744316101,gemini:gemini-3-flash-preview,False,36,2

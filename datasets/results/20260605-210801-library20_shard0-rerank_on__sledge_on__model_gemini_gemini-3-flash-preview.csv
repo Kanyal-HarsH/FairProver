@@ -1,0 +1,11 @@
+goal,success,depth,elapsed_s,model,timeout,use_calls,steps_len
+- sum_list (map f xs) = sum_list (map (uminus \<circ> f) xs),False,2,123.05910205841064,gemini:gemini-3-flash-preview,False,149,2
+finite {xs::('a::finite) list. length xs = n},False,1,139.95799374580383,gemini:gemini-3-flash-preview,False,159,1
+x \<le> y \<Longrightarrow> \<not> x < y \<longleftrightarrow> x = y,False,2,120.24652910232544,gemini:gemini-3-flash-preview,False,177,2
+a \<noteq> 0 \<Longrightarrow> gcd a b \<le> a,False,1,76.65401577949524,gemini:gemini-3-flash-preview,False,191,1
+\<lbrakk>disjnt X Y; Z \<subseteq> Y\<rbrakk> \<Longrightarrow> disjnt X Z,False,1,121.90126657485962,gemini:gemini-3-flash-preview,False,200,1
+takeWhile P (map f xs) = map f (takeWhile (P \<circ> f) xs),False,1,121.50544238090515,gemini:gemini-3-flash-preview,True,211,2
+lcm a a = normalize a,False,1,100.88174200057983,gemini:gemini-3-flash-preview,False,223,1
+(\<And>x. x \<in> set xs \<Longrightarrow> f x = id) \<Longrightarrow> fold f xs = id,False,2,154.38659143447876,gemini:gemini-3-flash-preview,False,241,2
+a \<squnion> b \<le> x \<Longrightarrow> (a \<le> x \<Longrightarrow> b \<le> x \<Longrightarrow> P) \<Longrightarrow> P,False,1,50.97301959991455,gemini:gemini-3-flash-preview,False,255,1
+"map_of xs k = Some y \<Longrightarrow> (k, y) \<in> set xs",False,1,120.33928418159485,gemini:gemini-3-flash-preview,True,269,2

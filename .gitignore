@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# IDE
+.idea/
+
+# Runtime logs and scratch
+*.log
+logs/attempts.log.jsonl
+logs/runs.log.jsonl
+logs/planner.log.jsonl
+tmp/
+
+# Trained model binaries (large; regenerated from committed logs)
+models/
+*.joblib
+*.pt
+

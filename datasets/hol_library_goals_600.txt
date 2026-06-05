@@ -1,0 +1,600 @@
+x \<noteq> y \<longleftrightarrow> x < y \<or> y < x
+strict_mono f
+finite F \<or> finite G \<Longrightarrow> finite (F \<inter> G)
+single_valuedp r \<longleftrightarrow> (\<forall>x. \<exists>\<^sub>\<le>\<^sub>1y. r x y)
+i < length xs \<Longrightarrow> (xs[i:=x])!i = x
+(map f xs = []) = (xs = [])
+\<bottom> = x \<squnion> y \<longleftrightarrow> x = \<bottom> \<and> y = \<bottom>
+Lcm (insert a A) = lcm a (Lcm A)
+transp_on A (<)
+inj_on f A \<Longrightarrow> y \<in> f ` A  \<Longrightarrow> f (the_inv_into A f y) = y
+0 < a \<Longrightarrow> a < 1 \<Longrightarrow> a * a ^ n < a ^ n
+totalp_on A (>)
+Suc n = n + 1
+bij_betw id A A
+of_nat n = 1 \<longleftrightarrow> n=1
+sorted_wrt f xs
+finite A \<Longrightarrow> finite B \<Longrightarrow> finite (A <+> B)
+(\<forall>B. finite B \<and> B \<subseteq> f ` A \<longrightarrow> P B) \<longleftrightarrow> (\<forall>B. finite B \<and> B \<subseteq> A \<longrightarrow> P (f ` B))
+bij_betw f A C
+x \<squnion> (y \<sqinter> z) \<le> (x \<squnion> y) \<sqinter> (x \<squnion> z)
+\<lbrakk>P []; \<And>x. P [x]; \<And>x y zs. \<lbrakk> P zs; P (y # zs) \<rbrakk> \<Longrightarrow> P (x # y # zs)\<rbrakk> \<Longrightarrow> P xs
+t k = Some x \<Longrightarrow> t(k\<mapsto>x) = t
+k \<le> m \<Longrightarrow> k \<le> n \<Longrightarrow> m - k \<le> n - k \<longleftrightarrow> m \<le> n
+finite {x :: 'a. P x} \<Longrightarrow> finite {x. \<not> P x} \<longleftrightarrow> finite (UNIV :: 'a set)
+m < Suc n \<longleftrightarrow> m = 0 \<or> (\<exists>j. m = Suc j \<and> j < n)
+- sum_list (map f xs) = sum_list (map (uminus \<circ> f) xs)
+asym r \<Longrightarrow> (x, y) \<in> r \<Longrightarrow> (y, x) \<notin> r
+max x bot = x
+\<Squnion>S = (\<lambda>x. x \<in> \<Union>(Collect ` S))
+plus 1 = Suc
+finite {xs::('a::finite) list. length xs = n}
+x < b \<Longrightarrow> x < a \<squnion> b
+(ListMem x xs) = (x \<in> set xs)
+of_nat (of_bool P) = of_bool P
+\<lbrakk>set xs \<subseteq> A; x \<in> A\<rbrakk> \<Longrightarrow> set(xs[i := x]) \<subseteq> A
+a \<in> {a}
+a \<in> f -` A \<Longrightarrow> f a \<in> A
+a gchoose (Suc k) = prod (\<lambda>i. a - of_nat i) {0..k} div fact (Suc k)
+(\<Inter>(r ` S))\<inverse> = (\<Inter>x\<in>S. (r x)\<inverse>)
+c \<in> A \<Longrightarrow> c \<notin> B \<Longrightarrow> c \<in> A - B
+coprime a (a - 1)
+\<top> = (\<lambda>x y. (x, y) \<in> UNIV)
+(\<And>x y. \<lbrakk> x \<in> set xs; y \<in> set xs; P x y \<rbrakk> \<Longrightarrow> Q x y) \<Longrightarrow> sorted_wrt P xs \<Longrightarrow> sorted_wrt Q xs
+i \<le> j \<Longrightarrow> [i..<(Suc j)] = [i..<j]@[j]
+set(xs[i:=x]) \<le> insert x (set xs)
+a dvd b * c \<longleftrightarrow> a dvd b
+x \<sqinter> (x \<sqinter> y) = x \<sqinter> y
+antisymp_on A R\<inverse>\<inverse> = antisymp_on A R
+foldr f xs a = foldl (\<lambda>x y. f y x) a (rev xs)
+inj_on f A \<Longrightarrow> x \<in> A \<Longrightarrow> the_inv_into A f (f x) = x
+inj f \<Longrightarrow> f -` {a} \<subseteq> {THE x. f x = a}
+List.extract P (x # xs) = (if P x then Some ([], x, xs) else    (case List.extract P xs of       None \<Rightarrow> None |       Some (ys, y, zs) \<Rightarrow> Some (x#ys, y, zs)))
+(+) a ` (s - t) = ((+) a ` s) - ((+) a ` t)
+\<lbrakk> i < size xs; j < size xs \<rbrakk> \<Longrightarrow> set(xs[i := xs!j, j := xs!i]) = set xs
+A \<inter> - A = {}
+map f [0 ..< Suc n] = f 0 # map (\<lambda>i. f (Suc i)) [0 ..< n]
+\<And>n. n \<in> N \<Longrightarrow> k \<le> n
+\<forall>x \<in> set xs. P x \<Longrightarrow> filter P xs = xs
+- A = (UNIV - A)
+comp_fun_idem f = comp_fun_idem_on UNIV f
+antisymp_on A (\<ge>)
+asym R \<Longrightarrow> asym (lex R)
+\<lbrakk> f \<subseteq>\<^sub>m g; g \<subseteq>\<^sub>m f \<rbrakk> \<Longrightarrow> f = g
+a dvd lcm a b
+count_list xs x = Suc n
+inj_on f (insert a A) \<longleftrightarrow> inj_on f A \<and> f a \<notin> f ` (A - {a})
+n < n \<Longrightarrow> R
+drop n (take m xs) = take (m-n) (drop n xs)
+C \<subseteq> A \<Longrightarrow> C \<subseteq> B \<Longrightarrow> C \<subseteq> A \<inter> B
+finite (range (Some :: 'a \<Rightarrow> 'a option)) = finite (UNIV :: 'a set)
+map_option f \<circ> case_sum g h = case_sum (map_option f \<circ> g) (map_option f \<circ> h)
+A = B \<longleftrightarrow> A \<subseteq> B \<and> B \<subseteq> A
+remdups (remdups xs) = remdups xs
+k \<le> j \<Longrightarrow> j - k + i = j + i - k
+F (x # xs) = x \<^bold>* F xs
+refl r \<Longrightarrow> (a, a) \<in> r
+f ` A = g ` B \<Longrightarrow> (h \<circ> f) ` A = (h \<circ> g) ` B
+finite A \<Longrightarrow> Inf A = fold inf top A
+a\<^sup>2 = a * a
+sup = (max :: 'a::{semilattice_sup,linorder} \<Rightarrow> 'a \<Rightarrow> 'a)
+Domain A - Domain B \<subseteq> Domain (A - B)
+drop n xs = y#ys \<Longrightarrow> xs!n = y
+'a::order set
+A \<union> (B - A) = A \<union> B
+\<lbrakk> xs \<noteq> []; \<And>x. P [x]; \<And>x xs. xs \<noteq> [] \<Longrightarrow> P xs \<Longrightarrow> P (x # xs)\<rbrakk> \<Longrightarrow> P xs
+override_on f g {} = f
+f -` (insert a B) = (f -` {a}) \<union> (f -` B)
+f ` A \<subseteq> B \<longleftrightarrow> A \<subseteq> f -` B
+\<forall>x. (x,x) \<notin> r \<Longrightarrow> (xs @ ys, xs @ zs) \<in> lex r \<Longrightarrow> (ys, zs) \<in> lex r
+x \<le> y \<Longrightarrow> \<not> x < y \<longleftrightarrow> x = y
+insert x A \<subseteq> B \<longleftrightarrow> x \<in> B \<and> A \<subseteq> B
+xs \<noteq> [] \<Longrightarrow> length (remdups_adj xs) \<ge> Suc 0
+k * lcm a b = lcm (k * a) (k * b) * unit_factor k
+last [x\<leftarrow>remdups xs. P x] = last [x\<leftarrow>xs. P x]
+distinct(map f xs) = (distinct xs \<and> inj_on f (set xs))
+b \<^bold>< a \<Longrightarrow> a \<^bold>* b = b
+(- 1) ^ (2*n) = 1
+filter P ys = x#xs \<Longrightarrow>   \<exists>us vs. ys = us @ x # vs \<and> (\<forall>u\<in>set us. \<not> P u) \<and> P x \<and> xs = filter P vs
+\<Squnion>S = (\<lambda>x y. (x, y) \<in> (\<Union>(Collect ` case_prod ` S)))
+x * x + y * y = 0 \<longleftrightarrow> x = 0 \<and> y = 0
+(y::'a::order) \<le> x \<Longrightarrow> max x y = x
+fcomp f g = comp g f
+k dvd n \<Longrightarrow> 0 < n \<Longrightarrow> k \<le> n
+y \<le> x \<Longrightarrow> x \<le> y \<longleftrightarrow> x = y
+a \<noteq> 0 \<Longrightarrow> gcd a b \<le> a
+inj_on fst (graph m)
+antisymp_on A (>)
+xs = ys \<Longrightarrow> (\<And>x. x \<in> set ys \<Longrightarrow> f x = g x) \<Longrightarrow> map f xs = map g ys
+gcd (int m) (int n) = int (gcd m n)
+lexordp_eq u (u @ v)
+List.extract P xs = Some (ys, y, zs) \<longleftrightarrow>    xs = ys @ y # zs \<and> P y \<and> \<not> (\<exists> y \<in> set ys. P y)
+i < length xs \<Longrightarrow> (xs @ ys) ! i = xs ! i
+\<not> y < x \<Longrightarrow> \<not> x < y \<longleftrightarrow> x = y
+x\<^sup>2 + y\<^sup>2 = 0 \<longleftrightarrow> x = 0 \<and> y = 0
+m \<le> n \<longleftrightarrow> m < n \<or> m = n
+a < x \<Longrightarrow> a \<sqinter> b < x
+\<not> a\<^sup>2 < 0
+\<lbrakk> list_all2 P xs ys; p < size xs \<rbrakk> \<Longrightarrow> P (xs!p) (ys!p)
+(insert a B) \<union> C = insert a (B \<union> C)
+Domain {} = {}
+r \<subseteq> s \<Longrightarrow> Field r \<subseteq> Field s
+\<not> finite A
+(- A) x = - (A x)
+{u. \<exists>x. u = f x} = range f
+finite (A <+> B) \<longleftrightarrow> finite A \<and> finite B
+c \<in> A \<union> B \<Longrightarrow> (c \<in> A \<Longrightarrow> P) \<Longrightarrow> (c \<in> B \<Longrightarrow> P) \<Longrightarrow> P
+((a,b) \<in> set (zip xs xs)) = (a \<in> set xs \<and> a = b)
+length(rotate1 xs) = length xs
+xs = ys \<Longrightarrow> (\<And>x. x \<in> set ys \<Longrightarrow> P x = Q x) \<Longrightarrow> filter P xs = filter Q ys
+image id = id
+b \<le> x \<Longrightarrow> a \<sqinter> b \<le> x
+max m (Suc n) = (case m of 0 \<Rightarrow> Suc n | Suc m' \<Rightarrow> Suc (max m' n))
+asymp_on A r \<Longrightarrow> irreflp_on A r
+map f (zip xs (map g ys)) = map (%(x,y). f(x, g y)) (zip xs ys)
+x \<le> a \<Longrightarrow> x \<le> a \<squnion> b
+\<bottom> \<Longrightarrow> P
+((A ===> (=)) ===> list_all2 A ===> list_all2 A) dropWhile dropWhile
+enumerate n [] = []
+(a::'a::order) < b \<Longrightarrow> f b < (c::'c::order) \<Longrightarrow>   (!!x y. x < y \<Longrightarrow> f x < f y) \<Longrightarrow> f a < c
+total r \<Longrightarrow> total (lexord r)
+x dvd Gcd A \<longleftrightarrow> (\<forall>y\<in>A. x dvd y)
+\<forall>x \<in> set xs. \<not> P x \<Longrightarrow> filter P xs = []
+\<lbrakk>disjnt X Y; Z \<subseteq> Y\<rbrakk> \<Longrightarrow> disjnt X Z
+map f xs = map f ys \<Longrightarrow> inj f \<Longrightarrow> xs = ys
+trans r \<Longrightarrow> antisym r \<Longrightarrow> trans (r - Id)
+(\<forall>i < Suc n. P i) = (P n \<and> (\<forall>i < n. P i))
+finite (dom m)
+\<lbrakk>xs \<noteq> []; hd xs \<noteq> []\<rbrakk> \<Longrightarrow> hd (concat xs) = hd (hd xs)
+Id_on {x. A x} = Collect (\<lambda>(x, y). x = y \<and> A x)
+funpow (Suc n) f = f \<circ> funpow n f
+sorted xs \<Longrightarrow> sorted (remdups xs)
+m \<le> m * m
+rotate1 (map f xs) = map f (rotate1 xs)
+remdups (map f (remdups xs)) = remdups (map f xs)
+\<And>x y z. x \<squnion> (y \<sqinter> z) = (x \<squnion> y) \<sqinter> (x \<squnion> z)
+lcm (- numeral n) a = lcm (numeral n) a
+inj f \<Longrightarrow> map_of t k = Some x \<Longrightarrow>    map_of (map (case_prod (\<lambda>k. Pair (f k))) t) (f k) = Some x
+Pow (set []) = {{}}
+inj_on f B \<Longrightarrow> a \<in> B \<Longrightarrow> A \<subseteq> B \<Longrightarrow> f a \<in> f ` A \<longleftrightarrow> a \<in> A
+yx \<in> r\<inverse> \<Longrightarrow> (\<And>x y. yx = (y, x) \<Longrightarrow> (x, y) \<in> r \<Longrightarrow> P) \<Longrightarrow> P
+\<not> finite A \<Longrightarrow> F A = z
+(\<And>x y. x < y \<Longrightarrow> f x < f y) \<Longrightarrow> strict_mono f
+coprime (a + 1) a
+these (Some ` A) = A
+'a::{euclidean_ring_cancel,semiring_gcd}
+c \<in> A \<Longrightarrow> A \<subseteq> B \<Longrightarrow> c \<in> B
+x\<^sup>2 \<le> y\<^sup>2 \<Longrightarrow> 0 \<le> y \<Longrightarrow> x \<le> y
+sorted_wrt f xs \<Longrightarrow> sorted_wrt f (filter P xs)
+x \<in> \<nat> \<Longrightarrow> (\<And>n. P (of_nat n)) \<Longrightarrow> P x
+S \<subseteq> T
+distinct xs \<Longrightarrow> distinct (removeAll x xs)
+\<not> P x \<Longrightarrow> remove1 x (filter P xs) = filter P xs
+a \<in> \<nat> \<Longrightarrow> b \<in> \<nat> \<Longrightarrow> a * b \<in> \<nat>
+(xs, y # ys) \<in> listrel1 r
+dom m1 \<inter> dom m2 = {}
+([x] = rev xs) = ([x] = xs)
+m < n \<Longrightarrow> Suc m < Suc n
+'a::comm_ring_1
+0 < n \<Longrightarrow> 0 \<le> a \<Longrightarrow> 0 \<le> b \<Longrightarrow> a ^ n = b ^ n \<longleftrightarrow> a = b
+(\<And>x y. R x y \<Longrightarrow> R y x) \<Longrightarrow> symp R
+mono f \<Longrightarrow> min (f m) (f n) = f (min m n)
+of_nat x \<le> numeral i ^ n \<longleftrightarrow> x \<le> numeral i ^ n
+f ++ g \<subseteq>\<^sub>m h \<Longrightarrow> g \<subseteq>\<^sub>m h
+r' \<subseteq> r \<Longrightarrow> s' \<subseteq> s \<Longrightarrow> r' O s' \<subseteq> r O s
+x#xs = filter P ys \<Longrightarrow>   \<exists>us vs. ys = us @ x # vs \<and> (\<forall>u\<in>set us. \<not> P u) \<and> P x \<and> xs = filter P vs
+Range {} = {}
+class.linorder (\<ge>) (>)
+A \<subseteq> f -` B \<longleftrightarrow> (\<forall>x\<in>A. f x \<in> B)
+(\<And>x. x \<in> A \<Longrightarrow> x \<in> B \<Longrightarrow> False) \<Longrightarrow> A \<inter> B = {}
+take n (map f xs) = map f (take n xs)
+sorted (map f (insort_key f x xs)) = sorted (map f xs)
+gcd (a ^ n) (b ^ n) = normalize (gcd a b ^ n)
+\<forall>x. (x,x) \<notin> r \<Longrightarrow> (xs @ ys, xs @ zs) \<in> lex r \<longleftrightarrow> (ys, zs) \<in> lex r
+n choose k \<le> 2^n
+sym r \<Longrightarrow> sym s \<Longrightarrow> sym (r \<inter> s)
+symp_on A R \<Longrightarrow> B \<subseteq> A \<Longrightarrow> symp_on B R
+rev (filter P xs) = filter P (rev xs)
+(list_all2 (rel_option P) ===> rel_option (list_all2 P)) those those
+irrefl_on A (r\<inverse>) = irrefl_on A r
+\<bar>m\<bar> * \<bar>n\<bar> = gcd m n * lcm m n
+distinct(map fst xys) \<Longrightarrow> (Some y = map_of xys x) = ((x,y) \<in> set xys)
+monotone_on {} orda ordb f
+\<lbrakk> x = y; \<And>z. z \<in> set_option y =simp=> f z = g z \<rbrakk> \<Longrightarrow> bind x f = bind y g
+(xs @ ys = zs) = (xs = take (length xs) zs \<and> ys = drop (length xs) zs)
+\<not>(x < y) \<longleftrightarrow> (x > y \<or> x = y)
+insert a (Collect P) = {u. u \<noteq> a \<longrightarrow> P u}
+0 < m \<Longrightarrow> n * m dvd m \<longleftrightarrow> n = 1
+pairwise R S \<longleftrightarrow> (\<forall>x\<in>S. \<forall>y\<in>S-{x}. R x y)
+a \<in> C \<Longrightarrow> (insert a B) \<inter> C = insert a (B \<inter> C)
+x \<in> set xs \<Longrightarrow> List.insert x xs = xs
+symp_on A R\<inverse>\<inverse> = symp_on A R
+lcm a b * gcd a b = normalize a * normalize b
+Nat n \<Longrightarrow> Rep_Nat (Abs_Nat n) = n
+Id_on A `` B = A \<inter> B
+m k = Some v \<Longrightarrow> (k, v) \<in> graph m
+Suc n choose Suc k = (n choose k) + (n choose Suc k)
+mono f \<longleftrightarrow> (\<forall>n. f n \<le> f (Suc n))
+\<forall>x \<in> set (zip a b). case_prod P x \<Longrightarrow> length a = length b \<Longrightarrow> list_all2 P a b
+list_ex P [i..<j] \<longleftrightarrow> \<not> (all_interval_nat (Not \<circ> P) i j)
+k \<le> m \<Longrightarrow> m \<le> n \<Longrightarrow> (n choose m) * (m choose k) = (n choose k) * ((n - k) choose (m - k))
+strict_mono_on S (\<lambda>x. x)
+distinct (a # b # xs) \<longleftrightarrow> (a \<noteq> b \<and> distinct (a # xs) \<and> distinct (b # xs))
+A - B = {x. x \<in> A \<and> x \<notin> B}
+takeWhile P (map f xs) = map f (takeWhile (P \<circ> f) xs)
+(xs @ ys = ys) = (xs = [])
+finite A \<Longrightarrow> inj_on f A \<longleftrightarrow> card (f ` A) = card A
+tl (xs @ ys) = (if xs = [] then tl ys else tl xs @ ys)
+A - B = {} \<longleftrightarrow> A \<subseteq> B
+A \<subseteq> B \<Longrightarrow> (\<And>x. x \<in> A \<Longrightarrow> P x \<longrightarrow> Q x) \<Longrightarrow> A \<inter> Collect P \<subseteq> B \<inter> Collect Q
+bij_betw f A B \<Longrightarrow> inj_on f A
+trans r \<Longrightarrow> (x, y) \<in> r \<Longrightarrow> (y, z) \<in> r \<Longrightarrow> (x, z) \<in> r
+{i..<j::int} = set [i..j - 1]
+(\<lambda>x. x) ` Y = Y
+f -` (g -` x) = (g \<circ> f) -` x
+r \<le> s \<inverse>\<inverse> \<longleftrightarrow> r \<inverse>\<inverse> \<le> s
+x \<in> graph m \<Longrightarrow> fst x \<in> dom m
+(=)\<inverse>\<inverse> = (=)
+lcm a b dvd c \<Longrightarrow> a dvd c
+lcm a a = normalize a
+a ^ (m + n) = a ^ m * a ^ n
+listrel (r\<^sup>*) = (listrel1 r)\<^sup>*
+Suc m < Suc n \<longleftrightarrow> m < n
+lcm (nat \<bar>k\<bar>) n = nat (lcm k (int n))
+(filter P xs = []) = (\<forall>x\<in>set xs. \<not> P x)
+map_of xs = map_of ys
+mono Q \<Longrightarrow> mono (\<lambda>i. (Q ^^ i) \<bottom>)
+sorted_wrt P xs = (\<forall>i j. i < j \<longrightarrow> j < length xs \<longrightarrow> P (xs ! i) (xs ! j))
+x \<le> y \<sqinter> z \<longleftrightarrow> x \<le> y \<and> x \<le> z
+Nat (Rep_Nat n)
+(a, b) \<in> r\<inverse> \<Longrightarrow> (b, a) \<in> r
+trans r \<longleftrightarrow> (\<forall>x y z. (x, y) \<in> r \<longrightarrow> (y, z) \<in> r \<longrightarrow> (x, z) \<in> r)
+x\<^sup>2 < 1 \<longleftrightarrow> \<bar>x\<bar> < 1
+distinct xs \<Longrightarrow> sum_list (map f xs) = sum f (set xs)
+irrefl_on A r \<longleftrightarrow> (\<forall>(a, b) \<in> r. a \<in> A \<longrightarrow> b \<in> A \<longrightarrow> a \<noteq> b)
+zip (x # xs) (y # ys) = (x, y) # zip xs ys
+rotate m (rotate n xs) = rotate (m+n) xs
+a ^ (m - n) = (if n \<le> m then (a ^ m) div (a ^ n) else 1)
+x \<in> Set.remove y A \<longleftrightarrow> x \<in> A \<and> x \<noteq> y
+inj_on f (set xs) \<Longrightarrow> distinct_adj (map f xs) \<longleftrightarrow> distinct_adj xs
+set (insort_insert x xs) = insert x (set xs)
+y \<in> ran (m|`A) \<Longrightarrow> \<exists>x\<in>A. m x = Some y
+(x # xs, y # ys) \<in> lex r \<longleftrightarrow> (x, y) \<in> r \<and> length xs = length ys \<or> x = y \<and> (xs, ys) \<in> lex r
+gcd 0 a = normalize a
+inj_on f (\<Union>(set ` A)) \<Longrightarrow> inj_on (map f) A
+min x y \<le> z \<longleftrightarrow> x \<le> z \<or> y \<le> z
+A \<subseteq> B \<Longrightarrow> Fpow A \<subseteq> Fpow B
+foldl f a (xs @ ys) = foldl f (foldl f a xs) ys
+'a set \<Rightarrow> 'b::ring_1
+of_nat (m + n) = of_nat m + of_nat n
+m \<noteq> n \<longleftrightarrow> m < n \<or> n < m
+set xs = rec_list {} (\<lambda>x _. insert x) xs
+of_nat (m * n) = of_nat m * of_nat n
+Set.bind {} f = {}
+0 gchoose k = (if k = 0 then 1 else 0)
+id \<circ>> g = g
+\<forall>x\<in>S. reflp_on (A x) (R x) \<Longrightarrow> reflp_on (\<Union>(A ` S)) (\<Squnion>(R ` S))
+x < y \<Longrightarrow> (\<not> P \<Longrightarrow> y < x) \<Longrightarrow> P
+bij_betw f A B \<Longrightarrow> finite A \<longleftrightarrow> finite B
+(f \<sqinter> g) x = f x \<sqinter> g x
+id \<circ> g = g
+bij h \<Longrightarrow> finite (h -` F) \<longleftrightarrow> finite F
+(\<And>x. x \<in> set xs \<Longrightarrow> f x = id) \<Longrightarrow> fold f xs = id
+f ` insert a B = insert (f a) (f ` B)
+((m ++ n) k = None) = (n k = None \<and> m k = None)
+(xs @ ys = xs) = (ys = [])
+n < length xs \<Longrightarrow> x \<in> set (xs[n := x])
+(- a) ^ n = (- 1) ^ n * a ^ n
+Bleast (set xs) P = (case filter P (sort xs) of     x#xs \<Rightarrow> x |     [] \<Rightarrow> abort_Bleast (set xs) P)
+(x \<sqinter> y) \<sqinter> z = x \<sqinter> (y \<sqinter> z)
+{x. x = a \<and> P x} = (if P a then {a} else {})
+gcd a b dvd gcd c d \<Longrightarrow> gcd c d dvd gcd a b \<Longrightarrow> gcd a b = gcd c d
+\<forall>x\<in>S. symp (r x) \<Longrightarrow> symp (\<Sqinter>(r ` S))
+i \<le> j \<Longrightarrow> i + k \<le> j + k
+0 < n \<Longrightarrow> n - Suc i < n
+(xs,xs) \<in> listrel(r\<^sup>*)
+(\<And>x. x \<in> set xs \<longrightarrow> f x = g x) \<Longrightarrow> map f xs = map g xs
+Powp (\<lambda>x. x \<in> A) = (\<lambda>x. x \<in> Pow A)
+\<lbrakk>(xs,ys) \<in> listrel(r\<^sup>*);  (ys,zs) \<in> listrel(r\<^sup>*)\<rbrakk> \<Longrightarrow> (xs,zs) \<in> listrel(r\<^sup>*)
+a \<in> insert a B
+nths (map f xs) I = map f (nths xs I)
+CHAR('a) > 0 \<longleftrightarrow> (\<exists>n>0. of_nat n = (0::'a))
+bij_betw ((+) a) A B \<longleftrightarrow> (+) a ` A = B
+(\<lambda>x. x - a) ` (s - t) = ((\<lambda>x. x - a) ` s) - ((\<lambda>x. x - a) ` t)
+a ^ Suc 0 = a
+sorted [m..<n]
+(remdups x = []) = (x = [])
+\<lbrakk> sorted_wrt P xs; i < j; j < length xs \<rbrakk> \<Longrightarrow> P (xs ! i) (xs ! j)
+ys \<in> set (List.n_lists n xs) \<Longrightarrow> length ys = n
+(x # xs, y # ys) \<in> listrel1 r \<longleftrightarrow>    (x,y) \<in> r \<and> xs = ys \<or> x = y \<and> (xs, ys) \<in> listrel1 r
+A - (- B) = A \<inter> B
+card A = Suc k
+(1 / a) ^ n = 1 / a ^ n
+\<exists>a. P a \<Longrightarrow> (\<And>x. P x \<Longrightarrow> Q x) \<Longrightarrow> Q (Least P)
+(a::'a::order) \<ge> f b
+f(x := f x) = f
+asymp_on A R \<Longrightarrow> (\<forall>y \<in> A. y \<noteq> x \<longrightarrow> \<not> R y x) \<longleftrightarrow> (\<forall>y. R y x \<longrightarrow> y \<notin> A)
+set(rotate n xs) = set xs
+antisym {x}
+[i..<j] = (if i<j then i#[Suc i..<j] else [])
+{} \<in> Pow B
+antimono f \<longleftrightarrow> (\<forall>x y. x \<le> y \<longrightarrow> f x \<ge> f y)
+length xs = length ys \<Longrightarrow> map fst (zip xs ys) = xs
+(of_int n = (0 :: 'a)) = (int CHAR('a) dvd n)
+{a} = {b} \<Longrightarrow> a = b
+a \<in> f -` {b} \<longleftrightarrow> f a = b
+bij_betw f X Y \<Longrightarrow> bij_betw (map f) (lists X) (lists Y)
+Lcm (A \<union> B) = lcm (Lcm A) (Lcm B)
+disjnt S S \<longleftrightarrow> S = {}
+finite M \<Longrightarrow> Gcd M = Gcd (M - {0})
+x \<in> A \<Longrightarrow> b = f x \<Longrightarrow> b \<in> f ` A
+lexordp xs ys
+rev (xs @ ys) = rev ys @ rev xs
+bij (uminus :: 'a \<Rightarrow> 'a::group_add)
+A \<subseteq> S \<Longrightarrow> sorted_wrt (\<prec>) (map f (sorted_key_list_of_set f A))
+m \<le> n \<Longrightarrow> m \<le> Suc n
+f(x:=y) = f \<longleftrightarrow> f x = y
+finite B \<Longrightarrow> A < B \<Longrightarrow> card A < card B
+min x top = x
+(y = 0 \<Longrightarrow> P) \<Longrightarrow> (\<And>nat. y = Suc nat \<Longrightarrow> P) \<Longrightarrow> P
+(a - of_nat k) * (a gchoose k) = a * ((a - 1) gchoose k)
+b \<notin> A
+single_valued r \<Longrightarrow> single_valued s \<Longrightarrow> single_valued (r O s)
+\<lbrakk> P [] [];   \<And>x xs. P (x#xs) [];   \<And>y ys. P [] (y#ys);    \<And>x xs y ys. P xs ys  \<Longrightarrow> P (x#xs) (y#ys) \<rbrakk>  \<Longrightarrow> P xs ys
+\<And>m. P m 0
+map fst (filter (\<lambda>p. snd p \<in> A) (zip xs [i..<i + length xs])) =    map fst (filter (\<lambda>p. snd p + i \<in> A) (zip xs [0..<length xs]))
+{i<..<j::int} = set [i+1..j - 1]
+list_all P xs \<longleftrightarrow> (\<forall>n < length xs. P (xs ! n))
+x \<le> y \<longleftrightarrow> x \<squnion> y = y
+n mod length xs = 0 \<Longrightarrow> rotate n xs = xs
+inj_on f A \<Longrightarrow> f ` A \<subseteq> B \<Longrightarrow> inj_on g B \<Longrightarrow> g ` B \<subseteq> A \<Longrightarrow> finite A \<Longrightarrow> finite B     \<Longrightarrow> card A = card B
+gcd x \<bar>y\<bar> = gcd x y
+List.extract P xs = None \<longleftrightarrow> \<not> (\<exists> x\<in>set xs. P x)
+Suc n choose n = Suc n
+set (replicate (Suc n) x) = {x}
+(filter P xs = xs) = (\<forall>x\<in>set xs. P x)
+(inv_image R f)\<inverse> = inv_image (R\<inverse>) f
+a \<in> {x. P x} \<Longrightarrow> P a
+(x,[]) \<notin> lexord r
+xs \<noteq> [] \<Longrightarrow> last (map f xs) = f (last xs)
+length xs \<le> 1 \<Longrightarrow> sorted_wrt P xs
+(\<lambda>x y. (x, y) \<in> R) = (\<lambda>x y. (x, y) \<in> S) \<longleftrightarrow> R = S
+(\<And>x y z. x \<in> A \<Longrightarrow> y \<in> A \<Longrightarrow> z \<in> A \<Longrightarrow> (x, y) \<in> r \<Longrightarrow> (y, z) \<in> r \<Longrightarrow> (x, z) \<in> r) \<Longrightarrow>   trans_on A r
+\<lbrakk>inj f; total r\<rbrakk> \<Longrightarrow> total (inv_image r f)
+m \<le> Suc n \<Longrightarrow> (m \<le> n \<Longrightarrow> R) \<Longrightarrow> (m = Suc n \<Longrightarrow> R) \<Longrightarrow> R
+x ^ numeral n = x * x ^ pred_numeral n
+asymp_on A (>)
+xs = [] \<longleftrightarrow> null xs
+coprime (prod_list xs) a
+of_nat c = (0 :: 'a)
+n < length xs \<Longrightarrow> hd(drop n xs) = xs!n
+x \<le> y \<Longrightarrow> x \<squnion> y = y
+finite A \<Longrightarrow> B \<subseteq> f ` A \<Longrightarrow> card B \<le> card A
+0 < n \<Longrightarrow> n = Suc(n - 1)
+trans_on A r \<Longrightarrow> asym_on A r \<longleftrightarrow> irrefl_on A r
+n \<noteq> Suc n
+asymp_on A R \<Longrightarrow> (\<forall>y \<in> A. y \<noteq> x \<longrightarrow> \<not> R x y) \<longleftrightarrow> (\<forall>y. R x y \<longrightarrow> y \<notin> A)
+sym (Id_on A)
+zip (map f xs) (map g ys) = map (\<lambda> (x, y). (f x, g y)) (zip xs ys)
+inj_on f A \<Longrightarrow> card (f ` A) = card A
+card {i::nat. i < n} = n
+(f ^^ 0) x = x
+x \<in> set xs \<Longrightarrow> y \<le> f x \<Longrightarrow> y \<le> size_list f xs
+(rel_set A ===> rel_set (list_all2 A)) lists lists
+graph (m(k := None)) = {e \<in> graph m. fst e \<noteq> k}
+gcd (a * c) b = gcd a b
+card A \<le> n
+\<lbrakk>distinct(map fst xys); (x,y) \<in> set xys\<rbrakk> \<Longrightarrow> map_of xys x = Some y
+\<And>x y::'a::linorder. x < y \<Longrightarrow> f x \<noteq> f y
+Lcm K \<ge> 0
+a \<circ> b = c \<Longrightarrow> a (b v) = c v
+0 \<in> \<nat>
+a \<circ> b = c \<circ> d \<Longrightarrow> a (b v) = c (d v)
+1 < a \<Longrightarrow> 1 < a ^ Suc n
+(length xs = Suc n) = (\<exists>y ys. xs = y # ys \<and> length ys = n)
+rotate n (rev xs) = rev(rotate (length xs - (n mod length xs)) xs)
+a dvd c \<Longrightarrow> gcd a b dvd c
+'a \<Rightarrow> 'b::wellorder
+map f xs = map f ys
+P (a - b) \<longleftrightarrow> \<not> (a < b \<and> \<not> P 0 \<or> (\<exists>d. a = b + d \<and> \<not> P d))
+of_nat = id
+insert x A \<subseteq> S
+case_option g h (map_option f x) = case_option g (h \<circ> f) x
+surj f \<Longrightarrow> surj g \<Longrightarrow> surj (g \<circ> f)
+xs \<noteq> [] \<Longrightarrow> arg_min_list f xs \<in> set xs
+P \<le> Q \<Longrightarrow> P x \<Longrightarrow> Q x
+A \<inter> C - B \<inter> C = A \<inter> C - B
+min n 0 = 0
+m a = Some b \<Longrightarrow> a \<in> dom m
+zip (replicate n x) ys = map (Pair x) (take n ys)
+concat(map (%x. [f x]) xs) = map f xs
+distinct xs
+(- x) ^ numeral (Num.Bit1 k) = - (x ^ numeral (Num.Bit1 k))
+asymp_on A R \<Longrightarrow> x \<in> A \<Longrightarrow> y \<in> A \<Longrightarrow> R x y \<Longrightarrow> \<not> R y x
+zip xs (map f ys) = map (\<lambda>(x, y). (x, f y)) (zip xs ys)
+(xs @ ys = xs @ zs) = (ys = zs)
+filter P (map f xs) = map f (filter (P \<circ> f) xs)
+length (enumerate n xs) = length xs
+is_unit a \<Longrightarrow> lcm b (c div a) = lcm b c
+b = f x \<Longrightarrow> b \<in> range f
+a < b \<Longrightarrow> f b = c \<Longrightarrow>   (!!x y. x < y \<Longrightarrow> f x < f y) \<Longrightarrow> f a < c
+n < m \<Longrightarrow> drop m (xs[n := x]) = drop m xs
+(x,y) \<in> lex r = ((x,y) \<in> lexord r \<and> length x = length y)
+(x, y) \<in> inv_image r f \<longleftrightarrow> (f x, f y) \<in> r
+R OO (S \<squnion> T) = R OO S \<squnion> R OO T
+inj f \<Longrightarrow> f x = f y \<Longrightarrow> x = y
+(a gchoose k) * a = of_nat k * (a gchoose k) + of_nat (Suc k) * (a gchoose (Suc k))
+\<lbrakk> (x, y) \<in> lexord r; (y, z) \<in> lexord r; trans r \<rbrakk> \<Longrightarrow> (x, z) \<in> lexord r
+(\<And>x y. f x y = f y x) \<Longrightarrow> (\<And>x y z. f (f x y) z = f x (f y z)) \<Longrightarrow>       combine_options f y (combine_options f x z) =      combine_options f x (combine_options f y z)
+k + m \<le> k + n \<longleftrightarrow> m \<le> n
+inj_on f A \<Longrightarrow> y \<notin> f ` A \<Longrightarrow> inj_on (f(x := y)) A
+inj_on f B \<Longrightarrow> A \<subset> B \<Longrightarrow> f ` A \<subset> f ` B
+f \<subseteq>\<^sub>m g \<Longrightarrow> g++f = g
+a \<squnion> b \<le> x \<Longrightarrow> (a \<le> x \<Longrightarrow> b \<le> x \<Longrightarrow> P) \<Longrightarrow> P
+((m(a\<mapsto>b)) x = Some y) = (x = a \<and> b = y \<or> x \<noteq> a \<and> m x = Some y)
+A = {} \<Longrightarrow> a \<notin> A
+gcd a b dvd lcm a b
+i \<le> j \<Longrightarrow> j \<le> k \<Longrightarrow> [i..k] = [i..j-1] @ [j..k]
+a \<circ> b = id \<circ> c \<Longrightarrow> a (b v) = c v
+rev (map f xs) = map f (rev xs)
+remdups_adj (xs @ y # ys) = remdups_adj (xs @ [y]) @ remdups_adj (dropWhile (\<lambda>x. x = y) ys)
+butlast(xs[k:=x]) =   (if k = size xs - 1 then butlast xs else (butlast xs)[k:=x])
+gcd a (b * c) = gcd a b
+\<exists>x\<in>f ` A. P x \<Longrightarrow> \<exists>x\<in>A. P (f x)
+Suc m - Suc n = m - n
+(\<And>x. R x x) \<Longrightarrow> reflp R
+j < length (takeWhile P xs) \<Longrightarrow> takeWhile P xs ! j = xs ! j
+(k + m) - (k + n) = m - n
+k < (LEAST x. P x) \<Longrightarrow> \<not> P k
+\<lbrakk> m x = Some y; inj_on m (dom m); z \<notin> ran m \<rbrakk> \<Longrightarrow> ran(m(x := Some z)) = ran m - {y} \<union> {z}
+a gchoose k = (- 1) ^ k * pochhammer (- a) k / fact k
+x dvd y \<Longrightarrow> m \<ge> n \<Longrightarrow> x ^ n dvd y ^ m
+\<not> m < n \<longleftrightarrow> n < Suc m
+i < length xs \<Longrightarrow> xs = take i xs @ xs!i # drop (Suc i) xs
+a^numeral m * (a^numeral n * b) = a^numeral (m + n) * b
+inj_on f (g ` A) \<Longrightarrow> inj_on g A \<Longrightarrow> x \<in> f ` g ` A \<Longrightarrow>     the_inv_into A (f \<circ> g) x = (the_inv_into A g \<circ> the_inv_into (g ` A) f) x
+is_unit a \<Longrightarrow> gcd b (c * a) = gcd b c
+f -` {} = {}
+strict_mono f \<Longrightarrow> inj_on f A
+strict_mono_on A f \<longleftrightarrow> (\<forall>r s. r \<in> A \<and> s \<in> A \<and> r < s \<longrightarrow> f r < f s)
+single_valued r \<Longrightarrow> (x, y) \<in> r \<Longrightarrow> (x, z) \<in> r \<Longrightarrow> y = z
+A \<union> (A \<union> B) = A \<union> B
+f ` (f -` A) = A \<inter> range f
+(x \<in> set xs) = (\<exists>i < length xs. xs!i = x)
+hd(rev xs) = last xs
+P k \<Longrightarrow> (\<And>n. P (Suc n) \<Longrightarrow> P n) \<Longrightarrow> P (k - i)
+class.semilattice_inf sup greater_eq greater
+asym_on A r \<Longrightarrow> irrefl_on A r
+map Suc [m..<n] = [Suc m..<Suc n]
+nat \<Rightarrow> ('b::ordered_comm_monoid_add)
+0 \<le> a ^ (2 * n)
+a \<noteq> b \<Longrightarrow> a \<le> b \<Longrightarrow> a < b
+length (filter P xs) \<le> length xs
+t(k\<mapsto>x) \<noteq> empty
+{s. P} = (if P then UNIV else {})
+(rev xs = [x]) = (xs = [x])
+finite A \<Longrightarrow> finite B \<Longrightarrow> A \<inter> B = {} \<Longrightarrow> card (A \<union> B) = card A + card B
+bij f \<Longrightarrow> f ` (- A) = - (f ` A)
+a \<le> b \<Longrightarrow> a \<noteq> b \<Longrightarrow> a < b
+x \<notin> A \<Longrightarrow> x \<notin> B \<Longrightarrow> insert x A = insert x B \<longleftrightarrow> A = B
+(xs @ ys) [n:= x] =   (if n < length xs then xs[n:= x] @ ys else xs @ (ys [n-length xs:= x]))
+comp_fun_idem insert
+Suc k * (Suc n choose Suc k) = Suc n * (n choose k)
+List.coset xs \<union> A = List.coset (List.filter (\<lambda>x. x \<notin> A) xs)
+is_unit a \<Longrightarrow> lcm (b div a) c = lcm b c
+\<And>a b. a \<^bold>\<le> b \<longleftrightarrow> a \<^bold>< b \<or> a = b
+\<forall>(x, y) \<in> set (zip xs ys). length x = length y \<Longrightarrow> length xs = length ys \<Longrightarrow> (concat xs = concat ys) = (xs = ys)
+{x. P x \<or> Q x} = {x. P x} \<union> {x. Q x}
+single_valuedp (\<lambda>x y. (x, y) \<in> r) \<longleftrightarrow> single_valued r
+xs = [] \<Longrightarrow> n = 0
+n < m \<Longrightarrow> m \<noteq> n
+refl_on A r \<Longrightarrow> refl_on B s \<Longrightarrow> refl_on (A \<inter> B) (r \<inter> s)
+sorted (map f xs) \<Longrightarrow> sorted (map f (remove1 x xs))
+Suc n \<le> m' \<Longrightarrow> \<exists>m. m' = Suc m
+(a + 1) gchoose (Suc k) = (a gchoose k) + (a gchoose (Suc k))
+A - B \<subseteq> A
+A \<inter> B = {x. x \<in> A \<and> x \<in> B}
+0 \<le> a \<Longrightarrow> a ^ n < 1 \<longleftrightarrow> (n > 0 \<and> a < 1)
+Lcm\<^sub>f\<^sub>i\<^sub>n (image (times b) A) = normalize (b * Lcm\<^sub>f\<^sub>i\<^sub>n A)
+Suc n = 1 + n
+finite r \<Longrightarrow> finite (Range r)
+ys \<noteq> [] \<Longrightarrow> tl (remdups_adj ys) = remdups_adj (dropWhile (\<lambda>x. x = hd ys) (tl ys))
+k * m < k * n \<longleftrightarrow> 0 < k \<and> m < n
+m < Suc n \<longleftrightarrow> m < n \<or> m = n
+b dvd gcd_list xs \<longleftrightarrow> (\<forall>a\<in>set xs. b dvd a)
+sorted (map f xs) \<Longrightarrow> sorted (map f (filter P xs))
+0 = lcm a b \<longleftrightarrow> a = 0 \<or> b = 0
+range g \<subseteq> S \<Longrightarrow> comp_fun_commute_on R (f \<circ> g)
+dropWhile P xs = drop (length (takeWhile P xs)) xs
+length (remdups_adj xs) \<le> length xs
+A \<subseteq> S \<Longrightarrow> fold_graph f z A y \<Longrightarrow> fold f z A = y
+\<lbrakk> distinct xs; i < length xs; j < length xs \<rbrakk> \<Longrightarrow> (xs!i = xs!j) = (i = j)
+b \<^bold>\<le> a \<longleftrightarrow> a \<^bold>* b = b
+numeral i ^ n < of_nat x \<longleftrightarrow> numeral i ^ n < x
+map2 h (map f xs) (map g xs) = map (\<lambda>x. h (f x) (g x)) xs
+(of_nat b) ^ w = of_nat x \<longleftrightarrow> b ^ w = x
+inj_on f A \<Longrightarrow> x \<in> f ` A \<Longrightarrow> A \<subseteq> B \<Longrightarrow> the_inv_into A f x \<in> B
+distinct xs \<Longrightarrow> remdups xs = xs
+n \<noteq> 0 \<longleftrightarrow> 0 < n
+UNIV \<noteq> {}
+(\<And>x y. f x y = f y x) \<Longrightarrow> combine_options f x y = combine_options f y x
+R O {} = {}
+coprime a (\<Prod>i\<in>A. f i)
+list_all2 P xs ys \<longleftrightarrow> length xs = length ys \<and> (\<forall>(x, y) \<in> set (zip xs ys). P x y)
+normalize c * lcm a b = lcm (c * a) (c * b)
+nat \<Rightarrow> nat \<Rightarrow> bool
+\<lbrakk> ys \<in> set (subseqs xs); distinct xs \<rbrakk> \<Longrightarrow> distinct ys
+finite (insert a A) \<longleftrightarrow> finite A
+n > 0 \<Longrightarrow> m dvd n \<Longrightarrow> m > 0
+\<lbrakk>disjnt X Y; Z \<subseteq> X\<rbrakk> \<Longrightarrow> disjnt Z Y
+(\<And>x y. x \<in> set xs \<Longrightarrow> y \<in> set xs \<Longrightarrow> f y \<circ> f x = f x \<circ> f y)   \<Longrightarrow> fold f (rev xs) = fold f xs
+X \<subseteq> set xs \<Longrightarrow> X \<in> set ` set (subseqs xs)
+trans r \<Longrightarrow> trans (inv_image r f)
+transp (\<lambda>x y. False)
+(\<And>x. x \<in> set xs \<Longrightarrow> f x = x) \<Longrightarrow> map f xs = xs
+UNIV \<inter> B = B
+coprime (a - 1) a
+Set.bind A (\<lambda>x. {f x}) = f ` A
+\<lbrakk>strict_mono_on A f; r \<in> A; s \<in> A; r < s\<rbrakk> \<Longrightarrow> f r < f s
+distinct xs \<Longrightarrow> distinct(remove1 x xs)
+fold f z A = fold g z A
+wf(listrel1 r) = wf r
+\<bottom> \<squnion> x = x
+(\<Sum>x\<leftarrow>xs. c * f x) = c * (\<Sum>x\<leftarrow>xs. f x)
+lexordp_eq [] ys = True
+upto_aux i j js = (if j<i then js else upto_aux i (j - 1) (j#js))
+(takeWhile P xs = xs) = (\<forall>x \<in> set xs. P x)
+inf = (min :: 'a::{semilattice_inf,linorder} \<Rightarrow> 'a \<Rightarrow> 'a)
+x \<squnion> y = \<bottom> \<longleftrightarrow> x = \<bottom> \<and> y = \<bottom>
+finite {n::nat. n < k}
+a ^ (m * n) = (a ^ m) ^ n
+set.F g (set xs) = list.F (map g (remdups xs))
+rotate (Suc n) xs = rotate1(rotate n xs)
+List.product xs ys = concat (map (\<lambda>x. map (\<lambda>y. (x,y)) ys) xs)
+xs [i := x, i := y] = xs [i := y]
+A \<subseteq> C \<Longrightarrow> D \<subseteq> B \<Longrightarrow> A - B \<subseteq> C - D
+[][i := y] = []
+\<And>x y z. x \<in> set xs \<Longrightarrow> y \<in> set xs \<Longrightarrow> z \<in> set xs \<Longrightarrow>                      P x y \<Longrightarrow> P y z \<Longrightarrow> P x z
+(\<not> a < b) \<longleftrightarrow> (\<not> a \<le> b) \<or> a = b
+map_of xs k = Some y \<Longrightarrow> (k, y) \<in> set xs
+length xs \<le> 1 \<Longrightarrow> rotate1 xs = xs
+a ^ n < b ^ n
+c \<in> A \<Longrightarrow> c \<in> A \<union> B
+\<lbrakk> \<And>x. x \<in> set xs \<Longrightarrow> Q x;  P s;  \<And>x s. Q x \<Longrightarrow> P s \<Longrightarrow> P (f x s) \<rbrakk>   \<Longrightarrow> P (fold f xs s)
+\<exists>x\<in>I. finite (A x) \<Longrightarrow> finite (\<Inter>x\<in>I. A x)
+Domain (A \<union> B) = Domain A \<union> Domain B
+map f (concat xs) = concat (map (map f) xs)
+insert a A \<inter> insert a B = insert a (A \<inter> B)
+i \<le> j \<Longrightarrow> i * k \<le> j * k
+(SIGMA x:A. B x) `` X = (\<Union>x\<in>X \<inter> A. B x)
+fold_graph f z A x \<and> x \<in> B
+'a::linorder \<Rightarrow> 'b::linorder
+\<nat> \<noteq> {}
+distinct (sort_key f xs) = distinct xs
+drop n (x # xs) = (if n = 0 then x # xs else drop (n - 1) xs)
+asymp_on A R \<Longrightarrow> antisymp_on A R
+(\<exists>!x\<in>X. P x) \<longleftrightarrow> (\<exists>x\<in>X. P x) \<and> (\<forall>x\<in>X. \<forall>y\<in>X. P x \<longrightarrow> P y \<longrightarrow> x = y)
+sorted xs \<Longrightarrow> sort xs = xs
+m \<le> n \<Longrightarrow> mono f \<Longrightarrow> (f ^^ m) \<bottom> \<le> (f ^^ n) \<bottom>
+map_option f \<circ> m(a\<mapsto>b) = (map_option f \<circ> m)(a\<mapsto>f b)
+mono f \<Longrightarrow> f (A \<inter> B) \<subseteq> f A \<inter> f B
+distinct xs \<Longrightarrow> remove1 x xs = removeAll x xs
+k \<le> j \<Longrightarrow> (i + j) - k = i + (j - k)
+CHAR('a) = 0 \<longleftrightarrow> (\<forall>n>0. of_nat n \<noteq> (0::'a))
+y \<in> set (x # xs) \<Longrightarrow> y=x \<or> y \<in> set xs
+comp_fun_idem Set.remove
+refl_on A r \<longleftrightarrow> (\<forall>(x, y) \<in> r. x \<in> A \<and> y \<in> A) \<and> (\<forall>x \<in> A. (x, x) \<in> r)
+sorted (map f xs) \<Longrightarrow> sort_key f xs = xs
+n choose k > 0 \<longleftrightarrow> k \<le> n
+m([] [\<mapsto>] bs) = m
+(empty = f++g) \<longleftrightarrow> f = empty \<and> g = empty
+a < 0 \<Longrightarrow> a ^ Suc (2 * n) < 0
+sym_on A r \<Longrightarrow> B \<subseteq> A \<Longrightarrow> sym_on B r
+transp_on A (>)
+(- 1) ^ Suc (2*n) = -1
+(\<And>x. x \<in> set xs \<Longrightarrow> 0 \<le> x) \<Longrightarrow> sum_list xs = 0 \<longleftrightarrow> (\<forall>x\<in> set xs. x = 0)
+Suc i < length (remdups_adj xs) \<Longrightarrow> remdups_adj xs ! i \<noteq> remdups_adj xs ! Suc i
+sorted [m..n]
+Set.bind (f ` A) g = Set.bind A (g \<circ> f)
+numeral (Num.pow k l) = numeral k ^ numeral l
+a = b \<Longrightarrow> xs = ys \<Longrightarrow> (\<And>x. x \<in> set xs \<Longrightarrow> f x = g x)     \<Longrightarrow> fold f xs a = fold g ys b

@@ -1,0 +1,20 @@
+(∃x. P x ∧ (Q x ⟶ R x)) ⟶ ((∃x. P x ∧ Q x) ⟶ (∃x. R x))
+(if A then f x else f y) = f (if A then x else y)
+finite A ⟹ card {x∈A. P x ∧ Q x} + card {x∈A. P x ∧ ¬ Q x} = card {x∈A. P x}
+finite A ⟹ inj_on f A ⟹ card (f ` A) = card A
+finite A ⟹ card ((A × B) ∩ (C × D)) = card (A ∩ C) * card (B ∩ D)
+finite A ⟹ sum (λx. (if P x then (1::nat) else 0)) A = card {x∈A. P x}
+finite A ⟹ card (A ∩ B) = card A - card (A - B)
+finite A ⟹ card (A ∪ B) + card (A ∩ B) = card A + card B
+finite A ⟹ card (SIGMA x∈A. F x) = sum (λx. card (F x)) A
+finite A ⟹ inj_on f A ⟹ sum (λx. (1::nat)) (f ` A) = card A
+finite A ⟹ finite B ⟹ (A ⊆ B) ⟷ (card A = card (A ∩ B))
+Range (converse r) = Domain r
+f ∘ (λx. x) = f
+sum_list (replicate n k) = n * k
+map f (drop n xs) = drop n (map f xs)
+nth (xs @ ys) i = nth xs i ⟷ i < length xs
+length (takeWhile P xs) + length (dropWhile P xs) = length xs
+rotate (i + j) xs = rotate i (rotate j xs)
+map snd (zip xs ys) = take (min (length xs) (length ys)) ys
+(map Suc [m..<n]) = [Suc m ..< Suc n]

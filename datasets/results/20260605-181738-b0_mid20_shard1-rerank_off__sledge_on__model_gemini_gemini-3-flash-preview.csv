@@ -1,0 +1,11 @@
+goal,success,depth,elapsed_s,model,timeout,use_calls,steps_len
+(∃x. P x ∨ Q x) ⟷ ((∃x. P x) ∨ (∃x. Q x)),True,1,25.423882961273193,gemini:gemini-3-flash-preview,False,4,2
+(P ⟶ (Q ⟶ R)) ⟷ ((P ∧ Q) ⟶ R),True,1,31.485788822174072,gemini:gemini-3-flash-preview,False,8,2
+(A - B) ∪ (A ∩ B) = A,True,1,33.24518942832947,gemini:gemini-3-flash-preview,False,12,2
+finite A ⟹ finite B ⟹ card (A ∪ B) ≤ card A + card B,True,1,48.45441436767578,gemini:gemini-3-flash-preview,False,23,2
+(f ` (A ∩ B)) ⊆ (f ` A ∩ f ` B),True,1,31.939394235610962,gemini:gemini-3-flash-preview,False,27,2
+drop (length xs) xs = [],True,1,39.086217403411865,gemini:gemini-3-flash-preview,False,30,2
+n ≤ m ⟶ n ≤ m * k + m,False,1,673.4286217689514,gemini:gemini-3-flash-preview,True,43,2
+abs (a+b) ≤ abs a + abs b,False,1,67.02004384994507,gemini:gemini-3-flash-preview,False,56,1
+(a::nat) ≤ b ⟶ a + c ≤ b + c,True,1,23.64670729637146,gemini:gemini-3-flash-preview,False,59,2
+map_option f None = None,True,1,24.49195694923401,gemini:gemini-3-flash-preview,False,62,2

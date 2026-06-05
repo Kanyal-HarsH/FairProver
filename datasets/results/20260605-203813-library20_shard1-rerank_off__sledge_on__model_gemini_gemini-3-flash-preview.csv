@@ -1,0 +1,11 @@
+goal,success,depth,elapsed_s,model,timeout,use_calls,steps_len
+max x bot = x,False,1,645.0114901065826,gemini:gemini-3-flash-preview,False,7,1
+(ListMem x xs) = (x \<in> set xs),True,1,52.809600591659546,gemini:gemini-3-flash-preview,False,18,2
+b \<^bold>< a \<Longrightarrow> a \<^bold>* b = b,False,1,65.8168215751648,gemini:gemini-3-flash-preview,False,31,1
+m \<le> n \<longleftrightarrow> m < n \<or> m = n,False,2,159.25285959243774,gemini:gemini-3-flash-preview,False,55,2
+(xs @ ys = zs) = (xs = take (length xs) zs \<and> ys = drop (length xs) zs),True,1,77.76153588294983,gemini:gemini-3-flash-preview,False,70,2
+A \<subseteq> B \<Longrightarrow> (\<And>x. x \<in> A \<Longrightarrow> P x \<longrightarrow> Q x) \<Longrightarrow> A \<inter> Collect P \<subseteq> B \<inter> Collect Q,True,1,43.2966685295105,gemini:gemini-3-flash-preview,False,75,2
+"trans r \<longleftrightarrow> (\<forall>x y z. (x, y) \<in> r \<longrightarrow> (y, z) \<in> r \<longrightarrow> (x, z) \<in> r)",True,1,57.442352056503296,gemini:gemini-3-flash-preview,False,89,2
+inj_on f A \<Longrightarrow> y \<notin> f ` A \<Longrightarrow> inj_on (f(x := y)) A,True,1,78.23371386528015,gemini:gemini-3-flash-preview,False,100,2
+n \<noteq> 0 \<longleftrightarrow> 0 < n,False,2,131.069810628891,gemini:gemini-3-flash-preview,False,122,2
+asymp_on A R \<Longrightarrow> antisymp_on A R,True,1,43.084407806396484,gemini:gemini-3-flash-preview,False,133,2

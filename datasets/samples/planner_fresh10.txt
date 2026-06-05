@@ -1,0 +1,10 @@
+(P ⟶ (Q ⟶ R)) ⟷ ((P ∧ Q) ⟶ R)
+(∀x. P x) ⟶ (∀y. P y)
+(A - B) ∪ (A ∩ B) = A
+finite A ⟹ finite B ⟹ (A ⊆ B ⟶ card A ≤ card B)
+finite A ⟹ finite B ⟹ card (A ∪ B) ≤ card A + card B
+inj_on f A ⟹ finite A ⟹ card (f ` A) = card A
+n ≤ m ⟶ m - n + n = m
+abs (a+b) ≤ abs a + abs b
+x \<noteq> y \<longleftrightarrow> x < y \<or> y < x
+strict_mono f

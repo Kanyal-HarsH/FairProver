@@ -1,0 +1,21 @@
+goal,success,depth,elapsed_s,model,timeout,use_calls,steps_len
+(∃x. P x ∧ (Q x ⟶ R x)) ⟶ ((∃x. P x ∧ Q x) ⟶ (∃x. R x)),False,2,244.17174077033997,gemini:gemini-3-flash-preview,False,27,2
+(if A then f x else f y) = f (if A then x else y),True,1,27.52416467666626,gemini:gemini-3-flash-preview,False,30,2
+finite A ⟹ card {x∈A. P x ∧ Q x} + card {x∈A. P x ∧ ¬ Q x} = card {x∈A. P x},False,1,659.9120452404022,gemini:gemini-3-flash-preview,False,35,1
+finite A ⟹ inj_on f A ⟹ card (f ` A) = card A,True,1,48.84320545196533,gemini:gemini-3-flash-preview,False,46,2
+finite A ⟹ card ((A × B) ∩ (C × D)) = card (A ∩ C) * card (B ∩ D),True,1,59.90628409385681,gemini:gemini-3-flash-preview,False,57,2
+finite A ⟹ sum (λx. (if P x then (1::nat) else 0)) A = card {x∈A. P x},False,1,239.47723817825317,gemini:gemini-3-flash-preview,False,59,1
+finite A ⟹ card (A ∩ B) = card A - card (A - B),False,1,646.744607925415,gemini:gemini-3-flash-preview,False,66,1
+finite A ⟹ card (A ∪ B) + card (A ∩ B) = card A + card B,False,1,695.6224920749664,gemini:gemini-3-flash-preview,False,72,1
+finite A ⟹ card (SIGMA x∈A. F x) = sum (λx. card (F x)) A,False,1,194.2917981147766,gemini:gemini-3-flash-preview,False,85,1
+finite A ⟹ inj_on f A ⟹ sum (λx. (1::nat)) (f ` A) = card A,True,1,182.8809039592743,gemini:gemini-3-flash-preview,False,98,2
+finite A ⟹ finite B ⟹ (A ⊆ B) ⟷ (card A = card (A ∩ B)),False,1,704.1993803977966,gemini:gemini-3-flash-preview,False,103,1
+Range (converse r) = Domain r,False,1,337.3333070278168,gemini:gemini-3-flash-preview,False,104,1
+f ∘ (λx. x) = f,False,1,320.3825616836548,gemini:gemini-3-flash-preview,False,105,1
+sum_list (replicate n k) = n * k,True,1,362.0074393749237,gemini:gemini-3-flash-preview,False,118,2
+map f (drop n xs) = drop n (map f xs),False,1,214.6463963985443,gemini:gemini-3-flash-preview,False,119,1
+nth (xs @ ys) i = nth xs i ⟷ i < length xs,False,1,734.762825012207,gemini:gemini-3-flash-preview,False,126,1
+length (takeWhile P xs) + length (dropWhile P xs) = length xs,False,1,245.88723754882812,gemini:gemini-3-flash-preview,False,127,1
+rotate (i + j) xs = rotate i (rotate j xs),False,1,293.3088893890381,gemini:gemini-3-flash-preview,False,128,1
+map snd (zip xs ys) = take (min (length xs) (length ys)) ys,False,1,276.8607461452484,gemini:gemini-3-flash-preview,False,129,1
+(map Suc [m..<n]) = [Suc m ..< Suc n],False,1,448.64584469795227,gemini:gemini-3-flash-preview,False,130,1

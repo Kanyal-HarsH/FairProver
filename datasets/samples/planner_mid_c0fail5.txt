@@ -1,0 +1,5 @@
+sym r ⟹ sym (r⁻¹)
+n ≤ m ⟶ n ≤ m * k + m
+n ≤ m ⟶ m - n + n = m
+abs (a+b) ≤ abs a + abs b
+min a b + max a b = a + b

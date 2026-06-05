@@ -1,0 +1,21 @@
+goal,success,depth,elapsed_s,model,timeout,use_calls,steps_len
+(A ⟶ B) ⟷ (¬A ∨ B),True,1,25.838520288467407,gemini:gemini-3-flash-preview,False,3,2
+(A ⟶ B) ⟶ (¬B ⟶ ¬A),True,1,49.40978407859802,gemini:gemini-3-flash-preview,False,7,2
+(f = g) ⟷ (∀x. f x = g x),True,1,43.05654549598694,gemini:gemini-3-flash-preview,False,11,2
+Pow A ⊆ Pow B ⟷ A ⊆ B,True,1,36.68570327758789,gemini:gemini-3-flash-preview,False,15,2
+Pow A ∩ Pow B = Pow (A ∩ B),True,1,39.21556329727173,gemini:gemini-3-flash-preview,False,18,2
+{x∈A. P x ∧ Q x} = {x∈A. P x} ∩ {x∈A. Q x},True,1,44.699424743652344,gemini:gemini-3-flash-preview,False,23,2
+x ∈ (A ∪ B) ⟷ (x ∈ A ∨ x ∈ B),True,1,33.19388675689697,gemini:gemini-3-flash-preview,False,26,2
+converse Id = Id,True,1,35.45384240150452,gemini:gemini-3-flash-preview,False,29,2
+(r O s) O t = r O (s O t),True,1,40.780563831329346,gemini:gemini-3-flash-preview,False,34,2
+r O Id = r,True,1,29.980060815811157,gemini:gemini-3-flash-preview,False,37,2
+Id_on A ⊆ Id,True,1,28.918753147125244,gemini:gemini-3-flash-preview,False,42,2
+map f (concat xss) = concat (map (map f) xss),True,1,52.32660984992981,gemini:gemini-3-flash-preview,False,53,2
+length (zip xs ys) = min (length xs) (length ys),True,1,50.858009338378906,gemini:gemini-3-flash-preview,False,56,2
+(m::nat) ≤ n ⟶ m ≤ n + k,True,1,48.54685664176941,gemini:gemini-3-flash-preview,False,59,2
+max (m::nat) n + k = max (m + k) (n + k),True,1,35.54647660255432,gemini:gemini-3-flash-preview,False,62,2
+(m::nat) * (n + k) = m*n + m*k,True,1,49.616617918014526,gemini:gemini-3-flash-preview,False,73,2
+m ≤ max (m::nat) n,True,1,63.56185722351074,gemini:gemini-3-flash-preview,False,76,2
+map Suc ([m..<m+n]) = [Suc m ..< Suc (m+n)],True,1,56.97374987602234,gemini:gemini-3-flash-preview,False,88,2
+((a::int) - b) + c = a + (c - b),True,1,64.09441208839417,gemini:gemini-3-flash-preview,False,91,2
+"fst (x,y) = x",True,1,31.826997756958008,gemini:gemini-3-flash-preview,False,94,2

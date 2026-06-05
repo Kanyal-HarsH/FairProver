@@ -1,0 +1,11 @@
+goal,success,depth,elapsed_s,model,timeout,use_calls,steps_len
+(A ⟶ B) ⟶ (¬B ⟶ ¬A),True,1,33.20412302017212,gemini:gemini-3-flash-preview,False,4,2
+Pow A ⊆ Pow B ⟷ A ⊆ B,True,1,33.95468592643738,gemini:gemini-3-flash-preview,False,8,2
+{x∈A. P x ∧ Q x} = {x∈A. P x} ∩ {x∈A. Q x},True,1,57.42016673088074,gemini:gemini-3-flash-preview,False,13,2
+converse Id = Id,True,1,39.33417558670044,gemini:gemini-3-flash-preview,False,16,2
+r O Id = r,True,1,29.67906355857849,gemini:gemini-3-flash-preview,False,19,2
+map f (concat xss) = concat (map (map f) xss),True,1,44.227391958236694,gemini:gemini-3-flash-preview,False,30,2
+(m::nat) ≤ n ⟶ m ≤ n + k,True,1,25.93230390548706,gemini:gemini-3-flash-preview,False,33,2
+(m::nat) * (n + k) = m*n + m*k,True,1,40.57130455970764,gemini:gemini-3-flash-preview,False,44,2
+map Suc ([m..<m+n]) = [Suc m ..< Suc (m+n)],True,1,46.59738826751709,gemini:gemini-3-flash-preview,False,55,2
+"fst (x,y) = x",True,1,22.702399730682373,gemini:gemini-3-flash-preview,False,58,2

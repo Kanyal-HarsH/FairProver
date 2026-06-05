@@ -1,0 +1,8 @@
+(A ⟶ B) ⟷ (¬A ∨ B)
+(A ⟶ B) ⟶ (¬B ⟶ ¬A)
+(f = g) ⟷ (∀x. f x = g x)
+(∀x∈A. P x ∧ Q x) ⟷ ((∀x∈A. P x) ∧ (∀x∈A. Q x))
+(∃x. P x ∨ Q x) ⟷ ((∃x. P x) ∨ (∃x. Q x))
+(P ⟶ Q) ⟷ (¬ P ∨ Q)
+sym r ⟹ sym (r⁻¹)
+n ≤ m ⟶ n ≤ m * k + m

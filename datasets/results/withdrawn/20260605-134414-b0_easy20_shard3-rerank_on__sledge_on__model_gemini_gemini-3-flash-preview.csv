@@ -1,0 +1,6 @@
+goal,success,depth,elapsed_s,model,timeout,use_calls,steps_len
+Pow A âŠ† Pow B âŸ· A âŠ† B,False,1,50.50269675254822,gemini:gemini-3-flash-preview,False,58,1
+converse Id = Id,True,1,27.598153591156006,gemini:gemini-3-flash-preview,False,61,2
+map f (concat xss) = concat (map (map f) xss),True,1,42.53097605705261,gemini:gemini-3-flash-preview,False,72,2
+(m::nat) * (n + k) = m*n + m*k,True,1,53.78654623031616,gemini:gemini-3-flash-preview,False,83,2
+"fst (x,y) = x",True,1,22.756360292434692,gemini:gemini-3-flash-preview,False,86,2

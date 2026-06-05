@@ -1,0 +1,20 @@
+(A ⟶ B) ⟷ (¬A ∨ B)
+(A ⟶ B) ⟶ (¬B ⟶ ¬A)
+(f = g) ⟷ (∀x. f x = g x)
+Pow A ⊆ Pow B ⟷ A ⊆ B
+Pow A ∩ Pow B = Pow (A ∩ B)
+{x∈A. P x ∧ Q x} = {x∈A. P x} ∩ {x∈A. Q x}
+x ∈ (A ∪ B) ⟷ (x ∈ A ∨ x ∈ B)
+converse Id = Id
+(r O s) O t = r O (s O t)
+r O Id = r
+Id_on A ⊆ Id
+map f (concat xss) = concat (map (map f) xss)
+length (zip xs ys) = min (length xs) (length ys)
+(m::nat) ≤ n ⟶ m ≤ n + k
+max (m::nat) n + k = max (m + k) (n + k)
+(m::nat) * (n + k) = m*n + m*k
+m ≤ max (m::nat) n
+map Suc ([m..<m+n]) = [Suc m ..< Suc (m+n)]
+((a::int) - b) + c = a + (c - b)
+fst (x,y) = x

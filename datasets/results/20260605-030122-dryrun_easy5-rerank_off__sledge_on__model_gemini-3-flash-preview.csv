@@ -1,0 +1,6 @@
+﻿goal,success,depth,elapsed_s,model,timeout,use_calls,steps_len
+map Suc ([m..<m+n]) = [Suc m ..< Suc (m+n)],True,1,49.63853931427002,gemini:gemini-3-flash-preview,False,12,2
+Pow A âˆ© Pow B = Pow (A âˆ© B),True,1,32.012187242507935,gemini:gemini-3-flash-preview,False,15,2
+(A âŸ¶ B) âŸ· (Â¬A âˆ¨ B),True,1,39.41929531097412,gemini:gemini-3-flash-preview,False,18,2
+"fst (x,y) = x",True,1,32.01795172691345,gemini:gemini-3-flash-preview,False,21,2
+Id_on A âŠ† Id,True,1,46.070929288864136,gemini:gemini-3-flash-preview,False,26,2

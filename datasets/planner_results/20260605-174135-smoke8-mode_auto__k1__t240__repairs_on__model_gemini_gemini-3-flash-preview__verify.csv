@@ -1,0 +1,9 @@
+goal,success,elapsed_s,mode,model,outline_chars,fills,failed_holes,had_sorry,verified_ok
+(A ⟶ B) ⟷ (¬A ∨ B),True,45.8157,auto,gemini:gemini-3-flash-preview,363,6,0,False,True
+(A ⟶ B) ⟶ (¬B ⟶ ¬A),True,64.2296,auto,gemini:gemini-3-flash-preview,408,5,0,False,True
+(f = g) ⟷ (∀x. f x = g x),False,324.0559,auto,gemini:gemini-3-flash-preview,283,0,0,True,True
+(∀x∈A. P x ∧ Q x) ⟷ ((∀x∈A. P x) ∧ (∀x∈A. Q x)),False,303.0372,auto,gemini:gemini-3-flash-preview,450,0,0,True,True
+(∃x. P x ∨ Q x) ⟷ ((∃x. P x) ∨ (∃x. Q x)),False,279.8798,auto,gemini:gemini-3-flash-preview,384,0,0,True,True
+(P ⟶ Q) ⟷ (¬ P ∨ Q),True,28.8007,auto,gemini:gemini-3-flash-preview,366,0,0,False,True
+sym r ⟹ sym (r⁻¹),False,320.1887,auto,gemini:gemini-3-flash-preview,273,0,0,True,True
+n ≤ m ⟶ n ≤ m * k + m,False,229.1475,auto,gemini:gemini-3-flash-preview,167,0,1,False,False

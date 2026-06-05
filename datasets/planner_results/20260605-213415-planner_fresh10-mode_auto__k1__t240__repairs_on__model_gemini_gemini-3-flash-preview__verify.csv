@@ -1,0 +1,11 @@
+goal,success,elapsed_s,mode,model,outline_chars,fills,failed_holes,had_sorry,verified_ok
+(P ⟶ (Q ⟶ R)) ⟷ ((P ∧ Q) ⟶ R),False,263.8118,auto,gemini:gemini-3-flash-preview,571,0,0,True,True
+(∀x. P x) ⟶ (∀y. P y),True,50.3848,auto,gemini:gemini-3-flash-preview,209,1,0,False,True
+(A - B) ∪ (A ∩ B) = A,False,271.3756,auto,gemini:gemini-3-flash-preview,527,0,0,True,True
+finite A ⟹ finite B ⟹ (A ⊆ B ⟶ card A ≤ card B),False,358.0826,auto,gemini:gemini-3-flash-preview,518,2,0,True,True
+finite A ⟹ finite B ⟹ card (A ∪ B) ≤ card A + card B,True,1842.6216,auto,gemini:gemini-3-flash-preview,307,0,1,False,True
+inj_on f A ⟹ finite A ⟹ card (f ` A) = card A,False,254.1427,auto,gemini:gemini-3-flash-preview,700,0,0,True,True
+n ≤ m ⟶ m - n + n = m,False,252.1736,auto,gemini:gemini-3-flash-preview,660,0,0,True,True
+abs (a+b) ≤ abs a + abs b,False,250.9339,auto,gemini:gemini-3-flash-preview,199,0,0,True,True
+x \<noteq> y \<longleftrightarrow> x < y \<or> y < x,False,165.0557,auto,gemini:gemini-3-flash-preview,493,0,1,False,False
+strict_mono f,False,250.3689,auto,gemini:gemini-3-flash-preview,658,0,0,True,True

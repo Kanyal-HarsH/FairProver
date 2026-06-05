@@ -1,0 +1,6 @@
+goal,success,depth,elapsed_s,model,timeout,use_calls,steps_len
+(A âŸ¶ B) âŸ¶ (Â¬B âŸ¶ Â¬A),False,1,80.13827157020569,gemini:gemini-3-flash-preview,False,18,1
+{xâˆˆA. P x âˆ§ Q x} = {xâˆˆA. P x} âˆ© {xâˆˆA. Q x},False,1,72.07742881774902,gemini:gemini-3-flash-preview,False,36,1
+r O Id = r,True,1,25.806931495666504,gemini:gemini-3-flash-preview,False,39,2
+(m::nat) â‰¤ n âŸ¶ m â‰¤ n + k,False,1,67.96133923530579,gemini:gemini-3-flash-preview,False,58,1
+map Suc ([m..<m+n]) = [Suc m ..< Suc (m+n)],True,1,45.083807945251465,gemini:gemini-3-flash-preview,False,70,2

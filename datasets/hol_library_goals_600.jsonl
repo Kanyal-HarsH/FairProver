@@ -1,0 +1,600 @@
+{"goal": "x \\<noteq> y \\<longleftrightarrow> x < y \\<or> y < x", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Orderings.thy", "theory": "Orderings", "imports": ["HOL", "keywords", "print_orders", "diag"]}
+{"goal": "strict_mono f", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Fun.thy", "theory": "Fun", "imports": ["Set", "keywords", "functor", "thy_goal_defn"]}
+{"goal": "finite F \\<or> finite G \\<Longrightarrow> finite (F \\<inter> G)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Finite_Set.thy", "theory": "Finite_Set", "imports": ["Product_Type", "Sum_Type", "Fields", "Relation"]}
+{"goal": "single_valuedp r \\<longleftrightarrow> (\\<forall>x. \\<exists>\\<^sub>\\<le>\\<^sub>1y. r x y)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "i < length xs \\<Longrightarrow> (xs[i:=x])!i = x", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "(map f xs = []) = (xs = [])", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "\\<bottom> = x \\<squnion> y \\<longleftrightarrow> x = \\<bottom> \\<and> y = \\<bottom>", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Lattices.thy", "theory": "Lattices", "imports": ["Groups"]}
+{"goal": "Lcm (insert a A) = lcm a (Lcm A)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\GCD.thy", "theory": "GCD", "imports": ["Groups_List", "Code_Numeral"]}
+{"goal": "transp_on A (<)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "inj_on f A \\<Longrightarrow> y \\<in> f ` A  \\<Longrightarrow> f (the_inv_into A f y) = y", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Fun.thy", "theory": "Fun", "imports": ["Set", "keywords", "functor", "thy_goal_defn"]}
+{"goal": "0 < a \\<Longrightarrow> a < 1 \\<Longrightarrow> a * a ^ n < a ^ n", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Power.thy", "theory": "Power", "imports": ["Num"]}
+{"goal": "totalp_on A (>)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "Suc n = n + 1", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "bij_betw id A A", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Fun.thy", "theory": "Fun", "imports": ["Set", "keywords", "functor", "thy_goal_defn"]}
+{"goal": "of_nat n = 1 \\<longleftrightarrow> n=1", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "sorted_wrt f xs", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "finite A \\<Longrightarrow> finite B \\<Longrightarrow> finite (A <+> B)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Finite_Set.thy", "theory": "Finite_Set", "imports": ["Product_Type", "Sum_Type", "Fields", "Relation"]}
+{"goal": "(\\<forall>B. finite B \\<and> B \\<subseteq> f ` A \\<longrightarrow> P B) \\<longleftrightarrow> (\\<forall>B. finite B \\<and> B \\<subseteq> A \\<longrightarrow> P (f ` B))", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Finite_Set.thy", "theory": "Finite_Set", "imports": ["Product_Type", "Sum_Type", "Fields", "Relation"]}
+{"goal": "bij_betw f A C", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Fun.thy", "theory": "Fun", "imports": ["Set", "keywords", "functor", "thy_goal_defn"]}
+{"goal": "x \\<squnion> (y \\<sqinter> z) \\<le> (x \\<squnion> y) \\<sqinter> (x \\<squnion> z)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Lattices.thy", "theory": "Lattices", "imports": ["Groups"]}
+{"goal": "\\<lbrakk>P []; \\<And>x. P [x]; \\<And>x y zs. \\<lbrakk> P zs; P (y # zs) \\<rbrakk> \\<Longrightarrow> P (x # y # zs)\\<rbrakk> \\<Longrightarrow> P xs", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "t k = Some x \\<Longrightarrow> t(k\\<mapsto>x) = t", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Map.thy", "theory": "Map", "imports": ["List", "abbrevs"]}
+{"goal": "k \\<le> m \\<Longrightarrow> k \\<le> n \\<Longrightarrow> m - k \\<le> n - k \\<longleftrightarrow> m \\<le> n", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "finite {x :: 'a. P x} \\<Longrightarrow> finite {x. \\<not> P x} \\<longleftrightarrow> finite (UNIV :: 'a set)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Finite_Set.thy", "theory": "Finite_Set", "imports": ["Product_Type", "Sum_Type", "Fields", "Relation"]}
+{"goal": "m < Suc n \\<longleftrightarrow> m = 0 \\<or> (\\<exists>j. m = Suc j \\<and> j < n)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "- sum_list (map f xs) = sum_list (map (uminus \\<circ> f) xs)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Groups_List.thy", "theory": "Groups_List", "imports": ["List"]}
+{"goal": "asym r \\<Longrightarrow> (x, y) \\<in> r \\<Longrightarrow> (y, x) \\<notin> r", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "max x bot = x", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Orderings.thy", "theory": "Orderings", "imports": ["HOL", "keywords", "print_orders", "diag"]}
+{"goal": "\\<Squnion>S = (\\<lambda>x. x \\<in> \\<Union>(Collect ` S))", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "plus 1 = Suc", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "finite {xs::('a::finite) list. length xs = n}", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "x < b \\<Longrightarrow> x < a \\<squnion> b", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Lattices.thy", "theory": "Lattices", "imports": ["Groups"]}
+{"goal": "(ListMem x xs) = (x \\<in> set xs)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "of_nat (of_bool P) = of_bool P", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "\\<lbrakk>set xs \\<subseteq> A; x \\<in> A\\<rbrakk> \\<Longrightarrow> set(xs[i := x]) \\<subseteq> A", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "a \\<in> {a}", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "a \\<in> f -` A \\<Longrightarrow> f a \\<in> A", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "a gchoose (Suc k) = prod (\\<lambda>i. a - of_nat i) {0..k} div fact (Suc k)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Binomial.thy", "theory": "Binomial", "imports": ["Presburger", "Factorial"]}
+{"goal": "(\\<Inter>(r ` S))\\<inverse> = (\\<Inter>x\\<in>S. (r x)\\<inverse>)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "c \\<in> A \\<Longrightarrow> c \\<notin> B \\<Longrightarrow> c \\<in> A - B", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "coprime a (a - 1)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\GCD.thy", "theory": "GCD", "imports": ["Groups_List", "Code_Numeral"]}
+{"goal": "\\<top> = (\\<lambda>x y. (x, y) \\<in> UNIV)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "(\\<And>x y. \\<lbrakk> x \\<in> set xs; y \\<in> set xs; P x y \\<rbrakk> \\<Longrightarrow> Q x y) \\<Longrightarrow> sorted_wrt P xs \\<Longrightarrow> sorted_wrt Q xs", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "i \\<le> j \\<Longrightarrow> [i..<(Suc j)] = [i..<j]@[j]", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "set(xs[i:=x]) \\<le> insert x (set xs)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "a dvd b * c \\<longleftrightarrow> a dvd b", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\GCD.thy", "theory": "GCD", "imports": ["Groups_List", "Code_Numeral"]}
+{"goal": "x \\<sqinter> (x \\<sqinter> y) = x \\<sqinter> y", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Lattices.thy", "theory": "Lattices", "imports": ["Groups"]}
+{"goal": "antisymp_on A R\\<inverse>\\<inverse> = antisymp_on A R", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "foldr f xs a = foldl (\\<lambda>x y. f y x) a (rev xs)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "inj_on f A \\<Longrightarrow> x \\<in> A \\<Longrightarrow> the_inv_into A f (f x) = x", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Fun.thy", "theory": "Fun", "imports": ["Set", "keywords", "functor", "thy_goal_defn"]}
+{"goal": "inj f \\<Longrightarrow> f -` {a} \\<subseteq> {THE x. f x = a}", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Fun.thy", "theory": "Fun", "imports": ["Set", "keywords", "functor", "thy_goal_defn"]}
+{"goal": "List.extract P (x # xs) = (if P x then Some ([], x, xs) else\n   (case List.extract P xs of\n      None \\<Rightarrow> None |\n      Some (ys, y, zs) \\<Rightarrow> Some (x#ys, y, zs)))", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "(+) a ` (s - t) = ((+) a ` s) - ((+) a ` t)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Fun.thy", "theory": "Fun", "imports": ["Set", "keywords", "functor", "thy_goal_defn"]}
+{"goal": "\\<lbrakk> i < size xs; j < size xs \\<rbrakk> \\<Longrightarrow> set(xs[i := xs!j, j := xs!i]) = set xs", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "A \\<inter> - A = {}", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "map f [0 ..< Suc n] = f 0 # map (\\<lambda>i. f (Suc i)) [0 ..< n]", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "\\<And>n. n \\<in> N \\<Longrightarrow> k \\<le> n", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "\\<forall>x \\<in> set xs. P x \\<Longrightarrow> filter P xs = xs", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "- A = (UNIV - A)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "comp_fun_idem f = comp_fun_idem_on UNIV f", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Finite_Set.thy", "theory": "Finite_Set", "imports": ["Product_Type", "Sum_Type", "Fields", "Relation"]}
+{"goal": "antisymp_on A (\\<ge>)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "asym R \\<Longrightarrow> asym (lex R)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "\\<lbrakk> f \\<subseteq>\\<^sub>m g; g \\<subseteq>\\<^sub>m f \\<rbrakk> \\<Longrightarrow> f = g", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Map.thy", "theory": "Map", "imports": ["List", "abbrevs"]}
+{"goal": "a dvd lcm a b", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\GCD.thy", "theory": "GCD", "imports": ["Groups_List", "Code_Numeral"]}
+{"goal": "count_list xs x = Suc n", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "inj_on f (insert a A) \\<longleftrightarrow> inj_on f A \\<and> f a \\<notin> f ` (A - {a})", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Fun.thy", "theory": "Fun", "imports": ["Set", "keywords", "functor", "thy_goal_defn"]}
+{"goal": "n < n \\<Longrightarrow> R", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "drop n (take m xs) = take (m-n) (drop n xs)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "C \\<subseteq> A \\<Longrightarrow> C \\<subseteq> B \\<Longrightarrow> C \\<subseteq> A \\<inter> B", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "finite (range (Some :: 'a \\<Rightarrow> 'a option)) = finite (UNIV :: 'a set)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Option.thy", "theory": "Option", "imports": ["Lifting"]}
+{"goal": "map_option f \\<circ> case_sum g h = case_sum (map_option f \\<circ> g) (map_option f \\<circ> h)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Option.thy", "theory": "Option", "imports": ["Lifting"]}
+{"goal": "A = B \\<longleftrightarrow> A \\<subseteq> B \\<and> B \\<subseteq> A", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "remdups (remdups xs) = remdups xs", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "k \\<le> j \\<Longrightarrow> j - k + i = j + i - k", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "F (x # xs) = x \\<^bold>* F xs", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Groups_List.thy", "theory": "Groups_List", "imports": ["List"]}
+{"goal": "refl r \\<Longrightarrow> (a, a) \\<in> r", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "f ` A = g ` B \\<Longrightarrow> (h \\<circ> f) ` A = (h \\<circ> g) ` B", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Fun.thy", "theory": "Fun", "imports": ["Set", "keywords", "functor", "thy_goal_defn"]}
+{"goal": "finite A \\<Longrightarrow> Inf A = fold inf top A", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Finite_Set.thy", "theory": "Finite_Set", "imports": ["Product_Type", "Sum_Type", "Fields", "Relation"]}
+{"goal": "a\\<^sup>2 = a * a", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Power.thy", "theory": "Power", "imports": ["Num"]}
+{"goal": "sup = (max :: 'a::{semilattice_sup,linorder} \\<Rightarrow> 'a \\<Rightarrow> 'a)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Lattices.thy", "theory": "Lattices", "imports": ["Groups"]}
+{"goal": "Domain A - Domain B \\<subseteq> Domain (A - B)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "drop n xs = y#ys \\<Longrightarrow> xs!n = y", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "'a::order set", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Fun.thy", "theory": "Fun", "imports": ["Set", "keywords", "functor", "thy_goal_defn"]}
+{"goal": "A \\<union> (B - A) = A \\<union> B", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "\\<lbrakk> xs \\<noteq> []; \\<And>x. P [x]; \\<And>x xs. xs \\<noteq> [] \\<Longrightarrow> P xs \\<Longrightarrow> P (x # xs)\\<rbrakk> \\<Longrightarrow> P xs", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "override_on f g {} = f", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Fun.thy", "theory": "Fun", "imports": ["Set", "keywords", "functor", "thy_goal_defn"]}
+{"goal": "f -` (insert a B) = (f -` {a}) \\<union> (f -` B)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "f ` A \\<subseteq> B \\<longleftrightarrow> A \\<subseteq> f -` B", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "\\<forall>x. (x,x) \\<notin> r \\<Longrightarrow> (xs @ ys, xs @ zs) \\<in> lex r \\<Longrightarrow> (ys, zs) \\<in> lex r", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "x \\<le> y \\<Longrightarrow> \\<not> x < y \\<longleftrightarrow> x = y", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Orderings.thy", "theory": "Orderings", "imports": ["HOL", "keywords", "print_orders", "diag"]}
+{"goal": "insert x A \\<subseteq> B \\<longleftrightarrow> x \\<in> B \\<and> A \\<subseteq> B", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "xs \\<noteq> [] \\<Longrightarrow> length (remdups_adj xs) \\<ge> Suc 0", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "k * lcm a b = lcm (k * a) (k * b) * unit_factor k", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\GCD.thy", "theory": "GCD", "imports": ["Groups_List", "Code_Numeral"]}
+{"goal": "last [x\\<leftarrow>remdups xs. P x] = last [x\\<leftarrow>xs. P x]", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "distinct(map f xs) = (distinct xs \\<and> inj_on f (set xs))", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "b \\<^bold>< a \\<Longrightarrow> a \\<^bold>* b = b", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Lattices.thy", "theory": "Lattices", "imports": ["Groups"]}
+{"goal": "(- 1) ^ (2*n) = 1", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Power.thy", "theory": "Power", "imports": ["Num"]}
+{"goal": "filter P ys = x#xs \\<Longrightarrow>\n  \\<exists>us vs. ys = us @ x # vs \\<and> (\\<forall>u\\<in>set us. \\<not> P u) \\<and> P x \\<and> xs = filter P vs", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "\\<Squnion>S = (\\<lambda>x y. (x, y) \\<in> (\\<Union>(Collect ` case_prod ` S)))", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "x * x + y * y = 0 \\<longleftrightarrow> x = 0 \\<and> y = 0", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Power.thy", "theory": "Power", "imports": ["Num"]}
+{"goal": "(y::'a::order) \\<le> x \\<Longrightarrow> max x y = x", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Orderings.thy", "theory": "Orderings", "imports": ["HOL", "keywords", "print_orders", "diag"]}
+{"goal": "fcomp f g = comp g f", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Fun.thy", "theory": "Fun", "imports": ["Set", "keywords", "functor", "thy_goal_defn"]}
+{"goal": "k dvd n \\<Longrightarrow> 0 < n \\<Longrightarrow> k \\<le> n", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "y \\<le> x \\<Longrightarrow> x \\<le> y \\<longleftrightarrow> x = y", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Orderings.thy", "theory": "Orderings", "imports": ["HOL", "keywords", "print_orders", "diag"]}
+{"goal": "a \\<noteq> 0 \\<Longrightarrow> gcd a b \\<le> a", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\GCD.thy", "theory": "GCD", "imports": ["Groups_List", "Code_Numeral"]}
+{"goal": "inj_on fst (graph m)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Map.thy", "theory": "Map", "imports": ["List", "abbrevs"]}
+{"goal": "antisymp_on A (>)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "xs = ys \\<Longrightarrow> (\\<And>x. x \\<in> set ys \\<Longrightarrow> f x = g x) \\<Longrightarrow> map f xs = map g ys", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "gcd (int m) (int n) = int (gcd m n)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\GCD.thy", "theory": "GCD", "imports": ["Groups_List", "Code_Numeral"]}
+{"goal": "lexordp_eq u (u @ v)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "List.extract P xs = Some (ys, y, zs) \\<longleftrightarrow>\n   xs = ys @ y # zs \\<and> P y \\<and> \\<not> (\\<exists> y \\<in> set ys. P y)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "i < length xs \\<Longrightarrow> (xs @ ys) ! i = xs ! i", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "\\<not> y < x \\<Longrightarrow> \\<not> x < y \\<longleftrightarrow> x = y", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Orderings.thy", "theory": "Orderings", "imports": ["HOL", "keywords", "print_orders", "diag"]}
+{"goal": "x\\<^sup>2 + y\\<^sup>2 = 0 \\<longleftrightarrow> x = 0 \\<and> y = 0", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Power.thy", "theory": "Power", "imports": ["Num"]}
+{"goal": "m \\<le> n \\<longleftrightarrow> m < n \\<or> m = n", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "a < x \\<Longrightarrow> a \\<sqinter> b < x", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Lattices.thy", "theory": "Lattices", "imports": ["Groups"]}
+{"goal": "\\<not> a\\<^sup>2 < 0", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Power.thy", "theory": "Power", "imports": ["Num"]}
+{"goal": "\\<lbrakk> list_all2 P xs ys; p < size xs \\<rbrakk> \\<Longrightarrow> P (xs!p) (ys!p)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "(insert a B) \\<union> C = insert a (B \\<union> C)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "Domain {} = {}", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "r \\<subseteq> s \\<Longrightarrow> Field r \\<subseteq> Field s", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "\\<not> finite A", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Finite_Set.thy", "theory": "Finite_Set", "imports": ["Product_Type", "Sum_Type", "Fields", "Relation"]}
+{"goal": "(- A) x = - (A x)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Lattices.thy", "theory": "Lattices", "imports": ["Groups"]}
+{"goal": "{u. \\<exists>x. u = f x} = range f", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "finite (A <+> B) \\<longleftrightarrow> finite A \\<and> finite B", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Finite_Set.thy", "theory": "Finite_Set", "imports": ["Product_Type", "Sum_Type", "Fields", "Relation"]}
+{"goal": "c \\<in> A \\<union> B \\<Longrightarrow> (c \\<in> A \\<Longrightarrow> P) \\<Longrightarrow> (c \\<in> B \\<Longrightarrow> P) \\<Longrightarrow> P", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "((a,b) \\<in> set (zip xs xs)) = (a \\<in> set xs \\<and> a = b)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "length(rotate1 xs) = length xs", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "xs = ys \\<Longrightarrow> (\\<And>x. x \\<in> set ys \\<Longrightarrow> P x = Q x) \\<Longrightarrow> filter P xs = filter Q ys", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "image id = id", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Fun.thy", "theory": "Fun", "imports": ["Set", "keywords", "functor", "thy_goal_defn"]}
+{"goal": "b \\<le> x \\<Longrightarrow> a \\<sqinter> b \\<le> x", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Lattices.thy", "theory": "Lattices", "imports": ["Groups"]}
+{"goal": "max m (Suc n) = (case m of 0 \\<Rightarrow> Suc n | Suc m' \\<Rightarrow> Suc (max m' n))", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "asymp_on A r \\<Longrightarrow> irreflp_on A r", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "map f (zip xs (map g ys)) = map (%(x,y). f(x, g y)) (zip xs ys)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "x \\<le> a \\<Longrightarrow> x \\<le> a \\<squnion> b", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Lattices.thy", "theory": "Lattices", "imports": ["Groups"]}
+{"goal": "\\<bottom> \\<Longrightarrow> P", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Orderings.thy", "theory": "Orderings", "imports": ["HOL", "keywords", "print_orders", "diag"]}
+{"goal": "((A ===> (=)) ===> list_all2 A ===> list_all2 A) dropWhile dropWhile", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "enumerate n [] = []", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "(a::'a::order) < b \\<Longrightarrow> f b < (c::'c::order) \\<Longrightarrow>\n  (!!x y. x < y \\<Longrightarrow> f x < f y) \\<Longrightarrow> f a < c", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Orderings.thy", "theory": "Orderings", "imports": ["HOL", "keywords", "print_orders", "diag"]}
+{"goal": "total r \\<Longrightarrow> total (lexord r)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "x dvd Gcd A \\<longleftrightarrow> (\\<forall>y\\<in>A. x dvd y)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\GCD.thy", "theory": "GCD", "imports": ["Groups_List", "Code_Numeral"]}
+{"goal": "\\<forall>x \\<in> set xs. \\<not> P x \\<Longrightarrow> filter P xs = []", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "\\<lbrakk>disjnt X Y; Z \\<subseteq> Y\\<rbrakk> \\<Longrightarrow> disjnt X Z", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "map f xs = map f ys \\<Longrightarrow> inj f \\<Longrightarrow> xs = ys", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "trans r \\<Longrightarrow> antisym r \\<Longrightarrow> trans (r - Id)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "(\\<forall>i < Suc n. P i) = (P n \\<and> (\\<forall>i < n. P i))", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "finite (dom m)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Map.thy", "theory": "Map", "imports": ["List", "abbrevs"]}
+{"goal": "\\<lbrakk>xs \\<noteq> []; hd xs \\<noteq> []\\<rbrakk> \\<Longrightarrow> hd (concat xs) = hd (hd xs)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "Id_on {x. A x} = Collect (\\<lambda>(x, y). x = y \\<and> A x)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "funpow (Suc n) f = f \\<circ> funpow n f", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "sorted xs \\<Longrightarrow> sorted (remdups xs)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "m \\<le> m * m", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "rotate1 (map f xs) = map f (rotate1 xs)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "remdups (map f (remdups xs)) = remdups (map f xs)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "\\<And>x y z. x \\<squnion> (y \\<sqinter> z) = (x \\<squnion> y) \\<sqinter> (x \\<squnion> z)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Lattices.thy", "theory": "Lattices", "imports": ["Groups"]}
+{"goal": "lcm (- numeral n) a = lcm (numeral n) a", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\GCD.thy", "theory": "GCD", "imports": ["Groups_List", "Code_Numeral"]}
+{"goal": "inj f \\<Longrightarrow> map_of t k = Some x \\<Longrightarrow>\n   map_of (map (case_prod (\\<lambda>k. Pair (f k))) t) (f k) = Some x", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Map.thy", "theory": "Map", "imports": ["List", "abbrevs"]}
+{"goal": "Pow (set []) = {{}}", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "inj_on f B \\<Longrightarrow> a \\<in> B \\<Longrightarrow> A \\<subseteq> B \\<Longrightarrow> f a \\<in> f ` A \\<longleftrightarrow> a \\<in> A", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Fun.thy", "theory": "Fun", "imports": ["Set", "keywords", "functor", "thy_goal_defn"]}
+{"goal": "yx \\<in> r\\<inverse> \\<Longrightarrow> (\\<And>x y. yx = (y, x) \\<Longrightarrow> (x, y) \\<in> r \\<Longrightarrow> P) \\<Longrightarrow> P", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "\\<not> finite A \\<Longrightarrow> F A = z", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Finite_Set.thy", "theory": "Finite_Set", "imports": ["Product_Type", "Sum_Type", "Fields", "Relation"]}
+{"goal": "(\\<And>x y. x < y \\<Longrightarrow> f x < f y) \\<Longrightarrow> strict_mono f", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Fun.thy", "theory": "Fun", "imports": ["Set", "keywords", "functor", "thy_goal_defn"]}
+{"goal": "coprime (a + 1) a", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\GCD.thy", "theory": "GCD", "imports": ["Groups_List", "Code_Numeral"]}
+{"goal": "these (Some ` A) = A", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Option.thy", "theory": "Option", "imports": ["Lifting"]}
+{"goal": "'a::{euclidean_ring_cancel,semiring_gcd}", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\GCD.thy", "theory": "GCD", "imports": ["Groups_List", "Code_Numeral"]}
+{"goal": "c \\<in> A \\<Longrightarrow> A \\<subseteq> B \\<Longrightarrow> c \\<in> B", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "x\\<^sup>2 \\<le> y\\<^sup>2 \\<Longrightarrow> 0 \\<le> y \\<Longrightarrow> x \\<le> y", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Power.thy", "theory": "Power", "imports": ["Num"]}
+{"goal": "sorted_wrt f xs \\<Longrightarrow> sorted_wrt f (filter P xs)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "x \\<in> \\<nat> \\<Longrightarrow> (\\<And>n. P (of_nat n)) \\<Longrightarrow> P x", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "S \\<subseteq> T", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Finite_Set.thy", "theory": "Finite_Set", "imports": ["Product_Type", "Sum_Type", "Fields", "Relation"]}
+{"goal": "distinct xs \\<Longrightarrow> distinct (removeAll x xs)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "\\<not> P x \\<Longrightarrow> remove1 x (filter P xs) = filter P xs", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "a \\<in> \\<nat> \\<Longrightarrow> b \\<in> \\<nat> \\<Longrightarrow> a * b \\<in> \\<nat>", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "(xs, y # ys) \\<in> listrel1 r", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "dom m1 \\<inter> dom m2 = {}", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Map.thy", "theory": "Map", "imports": ["List", "abbrevs"]}
+{"goal": "([x] = rev xs) = ([x] = xs)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "m < n \\<Longrightarrow> Suc m < Suc n", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "'a::comm_ring_1", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Binomial.thy", "theory": "Binomial", "imports": ["Presburger", "Factorial"]}
+{"goal": "0 < n \\<Longrightarrow> 0 \\<le> a \\<Longrightarrow> 0 \\<le> b \\<Longrightarrow> a ^ n = b ^ n \\<longleftrightarrow> a = b", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Power.thy", "theory": "Power", "imports": ["Num"]}
+{"goal": "(\\<And>x y. R x y \\<Longrightarrow> R y x) \\<Longrightarrow> symp R", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "mono f \\<Longrightarrow> min (f m) (f n) = f (min m n)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Fun.thy", "theory": "Fun", "imports": ["Set", "keywords", "functor", "thy_goal_defn"]}
+{"goal": "of_nat x \\<le> numeral i ^ n \\<longleftrightarrow> x \\<le> numeral i ^ n", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Power.thy", "theory": "Power", "imports": ["Num"]}
+{"goal": "f ++ g \\<subseteq>\\<^sub>m h \\<Longrightarrow> g \\<subseteq>\\<^sub>m h", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Map.thy", "theory": "Map", "imports": ["List", "abbrevs"]}
+{"goal": "r' \\<subseteq> r \\<Longrightarrow> s' \\<subseteq> s \\<Longrightarrow> r' O s' \\<subseteq> r O s", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "x#xs = filter P ys \\<Longrightarrow>\n  \\<exists>us vs. ys = us @ x # vs \\<and> (\\<forall>u\\<in>set us. \\<not> P u) \\<and> P x \\<and> xs = filter P vs", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "Range {} = {}", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "class.linorder (\\<ge>) (>)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Orderings.thy", "theory": "Orderings", "imports": ["HOL", "keywords", "print_orders", "diag"]}
+{"goal": "A \\<subseteq> f -` B \\<longleftrightarrow> (\\<forall>x\\<in>A. f x \\<in> B)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "(\\<And>x. x \\<in> A \\<Longrightarrow> x \\<in> B \\<Longrightarrow> False) \\<Longrightarrow> A \\<inter> B = {}", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "take n (map f xs) = map f (take n xs)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "sorted (map f (insort_key f x xs)) = sorted (map f xs)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "gcd (a ^ n) (b ^ n) = normalize (gcd a b ^ n)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\GCD.thy", "theory": "GCD", "imports": ["Groups_List", "Code_Numeral"]}
+{"goal": "\\<forall>x. (x,x) \\<notin> r \\<Longrightarrow> (xs @ ys, xs @ zs) \\<in> lex r \\<longleftrightarrow> (ys, zs) \\<in> lex r", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "n choose k \\<le> 2^n", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Binomial.thy", "theory": "Binomial", "imports": ["Presburger", "Factorial"]}
+{"goal": "sym r \\<Longrightarrow> sym s \\<Longrightarrow> sym (r \\<inter> s)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "symp_on A R \\<Longrightarrow> B \\<subseteq> A \\<Longrightarrow> symp_on B R", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "rev (filter P xs) = filter P (rev xs)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "(list_all2 (rel_option P) ===> rel_option (list_all2 P)) those those", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "irrefl_on A (r\\<inverse>) = irrefl_on A r", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "\\<bar>m\\<bar> * \\<bar>n\\<bar> = gcd m n * lcm m n", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\GCD.thy", "theory": "GCD", "imports": ["Groups_List", "Code_Numeral"]}
+{"goal": "distinct(map fst xys) \\<Longrightarrow> (Some y = map_of xys x) = ((x,y) \\<in> set xys)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Map.thy", "theory": "Map", "imports": ["List", "abbrevs"]}
+{"goal": "monotone_on {} orda ordb f", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Fun.thy", "theory": "Fun", "imports": ["Set", "keywords", "functor", "thy_goal_defn"]}
+{"goal": "\\<lbrakk> x = y; \\<And>z. z \\<in> set_option y =simp=> f z = g z \\<rbrakk> \\<Longrightarrow> bind x f = bind y g", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Option.thy", "theory": "Option", "imports": ["Lifting"]}
+{"goal": "(xs @ ys = zs) = (xs = take (length xs) zs \\<and> ys = drop (length xs) zs)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "\\<not>(x < y) \\<longleftrightarrow> (x > y \\<or> x = y)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Orderings.thy", "theory": "Orderings", "imports": ["HOL", "keywords", "print_orders", "diag"]}
+{"goal": "insert a (Collect P) = {u. u \\<noteq> a \\<longrightarrow> P u}", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "0 < m \\<Longrightarrow> n * m dvd m \\<longleftrightarrow> n = 1", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "pairwise R S \\<longleftrightarrow> (\\<forall>x\\<in>S. \\<forall>y\\<in>S-{x}. R x y)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "a \\<in> C \\<Longrightarrow> (insert a B) \\<inter> C = insert a (B \\<inter> C)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "x \\<in> set xs \\<Longrightarrow> List.insert x xs = xs", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "symp_on A R\\<inverse>\\<inverse> = symp_on A R", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "lcm a b * gcd a b = normalize a * normalize b", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\GCD.thy", "theory": "GCD", "imports": ["Groups_List", "Code_Numeral"]}
+{"goal": "Nat n \\<Longrightarrow> Rep_Nat (Abs_Nat n) = n", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "Id_on A `` B = A \\<inter> B", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "m k = Some v \\<Longrightarrow> (k, v) \\<in> graph m", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Map.thy", "theory": "Map", "imports": ["List", "abbrevs"]}
+{"goal": "Suc n choose Suc k = (n choose k) + (n choose Suc k)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Binomial.thy", "theory": "Binomial", "imports": ["Presburger", "Factorial"]}
+{"goal": "mono f \\<longleftrightarrow> (\\<forall>n. f n \\<le> f (Suc n))", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "\\<forall>x \\<in> set (zip a b). case_prod P x \\<Longrightarrow> length a = length b \\<Longrightarrow> list_all2 P a b", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "list_ex P [i..<j] \\<longleftrightarrow> \\<not> (all_interval_nat (Not \\<circ> P) i j)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "k \\<le> m \\<Longrightarrow> m \\<le> n \\<Longrightarrow> (n choose m) * (m choose k) = (n choose k) * ((n - k) choose (m - k))", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Binomial.thy", "theory": "Binomial", "imports": ["Presburger", "Factorial"]}
+{"goal": "strict_mono_on S (\\<lambda>x. x)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Fun.thy", "theory": "Fun", "imports": ["Set", "keywords", "functor", "thy_goal_defn"]}
+{"goal": "distinct (a # b # xs) \\<longleftrightarrow> (a \\<noteq> b \\<and> distinct (a # xs) \\<and> distinct (b # xs))", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "A - B = {x. x \\<in> A \\<and> x \\<notin> B}", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "takeWhile P (map f xs) = map f (takeWhile (P \\<circ> f) xs)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "(xs @ ys = ys) = (xs = [])", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "finite A \\<Longrightarrow> inj_on f A \\<longleftrightarrow> card (f ` A) = card A", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Finite_Set.thy", "theory": "Finite_Set", "imports": ["Product_Type", "Sum_Type", "Fields", "Relation"]}
+{"goal": "tl (xs @ ys) = (if xs = [] then tl ys else tl xs @ ys)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "A - B = {} \\<longleftrightarrow> A \\<subseteq> B", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "A \\<subseteq> B \\<Longrightarrow> (\\<And>x. x \\<in> A \\<Longrightarrow> P x \\<longrightarrow> Q x) \\<Longrightarrow> A \\<inter> Collect P \\<subseteq> B \\<inter> Collect Q", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "bij_betw f A B \\<Longrightarrow> inj_on f A", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Fun.thy", "theory": "Fun", "imports": ["Set", "keywords", "functor", "thy_goal_defn"]}
+{"goal": "trans r \\<Longrightarrow> (x, y) \\<in> r \\<Longrightarrow> (y, z) \\<in> r \\<Longrightarrow> (x, z) \\<in> r", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "{i..<j::int} = set [i..j - 1]", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "(\\<lambda>x. x) ` Y = Y", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "f -` (g -` x) = (g \\<circ> f) -` x", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Fun.thy", "theory": "Fun", "imports": ["Set", "keywords", "functor", "thy_goal_defn"]}
+{"goal": "r \\<le> s \\<inverse>\\<inverse> \\<longleftrightarrow> r \\<inverse>\\<inverse> \\<le> s", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "x \\<in> graph m \\<Longrightarrow> fst x \\<in> dom m", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Map.thy", "theory": "Map", "imports": ["List", "abbrevs"]}
+{"goal": "(=)\\<inverse>\\<inverse> = (=)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "lcm a b dvd c \\<Longrightarrow> a dvd c", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\GCD.thy", "theory": "GCD", "imports": ["Groups_List", "Code_Numeral"]}
+{"goal": "lcm a a = normalize a", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\GCD.thy", "theory": "GCD", "imports": ["Groups_List", "Code_Numeral"]}
+{"goal": "a ^ (m + n) = a ^ m * a ^ n", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Power.thy", "theory": "Power", "imports": ["Num"]}
+{"goal": "listrel (r\\<^sup>*) = (listrel1 r)\\<^sup>*", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "Suc m < Suc n \\<longleftrightarrow> m < n", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "lcm (nat \\<bar>k\\<bar>) n = nat (lcm k (int n))", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\GCD.thy", "theory": "GCD", "imports": ["Groups_List", "Code_Numeral"]}
+{"goal": "(filter P xs = []) = (\\<forall>x\\<in>set xs. \\<not> P x)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "map_of xs = map_of ys", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Map.thy", "theory": "Map", "imports": ["List", "abbrevs"]}
+{"goal": "mono Q \\<Longrightarrow> mono (\\<lambda>i. (Q ^^ i) \\<bottom>)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "sorted_wrt P xs = (\\<forall>i j. i < j \\<longrightarrow> j < length xs \\<longrightarrow> P (xs ! i) (xs ! j))", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "x \\<le> y \\<sqinter> z \\<longleftrightarrow> x \\<le> y \\<and> x \\<le> z", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Lattices.thy", "theory": "Lattices", "imports": ["Groups"]}
+{"goal": "Nat (Rep_Nat n)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "(a, b) \\<in> r\\<inverse> \\<Longrightarrow> (b, a) \\<in> r", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "trans r \\<longleftrightarrow> (\\<forall>x y z. (x, y) \\<in> r \\<longrightarrow> (y, z) \\<in> r \\<longrightarrow> (x, z) \\<in> r)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "x\\<^sup>2 < 1 \\<longleftrightarrow> \\<bar>x\\<bar> < 1", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Power.thy", "theory": "Power", "imports": ["Num"]}
+{"goal": "distinct xs \\<Longrightarrow> sum_list (map f xs) = sum f (set xs)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Groups_List.thy", "theory": "Groups_List", "imports": ["List"]}
+{"goal": "irrefl_on A r \\<longleftrightarrow> (\\<forall>(a, b) \\<in> r. a \\<in> A \\<longrightarrow> b \\<in> A \\<longrightarrow> a \\<noteq> b)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "zip (x # xs) (y # ys) = (x, y) # zip xs ys", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "rotate m (rotate n xs) = rotate (m+n) xs", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "a ^ (m - n) = (if n \\<le> m then (a ^ m) div (a ^ n) else 1)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Power.thy", "theory": "Power", "imports": ["Num"]}
+{"goal": "x \\<in> Set.remove y A \\<longleftrightarrow> x \\<in> A \\<and> x \\<noteq> y", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "inj_on f (set xs) \\<Longrightarrow> distinct_adj (map f xs) \\<longleftrightarrow> distinct_adj xs", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "set (insort_insert x xs) = insert x (set xs)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "y \\<in> ran (m|`A) \\<Longrightarrow> \\<exists>x\\<in>A. m x = Some y", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Map.thy", "theory": "Map", "imports": ["List", "abbrevs"]}
+{"goal": "(x # xs, y # ys) \\<in> lex r \\<longleftrightarrow> (x, y) \\<in> r \\<and> length xs = length ys \\<or> x = y \\<and> (xs, ys) \\<in> lex r", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "gcd 0 a = normalize a", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\GCD.thy", "theory": "GCD", "imports": ["Groups_List", "Code_Numeral"]}
+{"goal": "inj_on f (\\<Union>(set ` A)) \\<Longrightarrow> inj_on (map f) A", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "min x y \\<le> z \\<longleftrightarrow> x \\<le> z \\<or> y \\<le> z", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Lattices.thy", "theory": "Lattices", "imports": ["Groups"]}
+{"goal": "A \\<subseteq> B \\<Longrightarrow> Fpow A \\<subseteq> Fpow B", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Finite_Set.thy", "theory": "Finite_Set", "imports": ["Product_Type", "Sum_Type", "Fields", "Relation"]}
+{"goal": "foldl f a (xs @ ys) = foldl f (foldl f a xs) ys", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "'a set \\<Rightarrow> 'b::ring_1", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Binomial.thy", "theory": "Binomial", "imports": ["Presburger", "Factorial"]}
+{"goal": "of_nat (m + n) = of_nat m + of_nat n", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "m \\<noteq> n \\<longleftrightarrow> m < n \\<or> n < m", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "set xs = rec_list {} (\\<lambda>x _. insert x) xs", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "of_nat (m * n) = of_nat m * of_nat n", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "Set.bind {} f = {}", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "0 gchoose k = (if k = 0 then 1 else 0)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Binomial.thy", "theory": "Binomial", "imports": ["Presburger", "Factorial"]}
+{"goal": "id \\<circ>> g = g", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Fun.thy", "theory": "Fun", "imports": ["Set", "keywords", "functor", "thy_goal_defn"]}
+{"goal": "\\<forall>x\\<in>S. reflp_on (A x) (R x) \\<Longrightarrow> reflp_on (\\<Union>(A ` S)) (\\<Squnion>(R ` S))", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "x < y \\<Longrightarrow> (\\<not> P \\<Longrightarrow> y < x) \\<Longrightarrow> P", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Orderings.thy", "theory": "Orderings", "imports": ["HOL", "keywords", "print_orders", "diag"]}
+{"goal": "bij_betw f A B \\<Longrightarrow> finite A \\<longleftrightarrow> finite B", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Finite_Set.thy", "theory": "Finite_Set", "imports": ["Product_Type", "Sum_Type", "Fields", "Relation"]}
+{"goal": "(f \\<sqinter> g) x = f x \\<sqinter> g x", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Lattices.thy", "theory": "Lattices", "imports": ["Groups"]}
+{"goal": "id \\<circ> g = g", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Fun.thy", "theory": "Fun", "imports": ["Set", "keywords", "functor", "thy_goal_defn"]}
+{"goal": "bij h \\<Longrightarrow> finite (h -` F) \\<longleftrightarrow> finite F", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Finite_Set.thy", "theory": "Finite_Set", "imports": ["Product_Type", "Sum_Type", "Fields", "Relation"]}
+{"goal": "(\\<And>x. x \\<in> set xs \\<Longrightarrow> f x = id) \\<Longrightarrow> fold f xs = id", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "f ` insert a B = insert (f a) (f ` B)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "((m ++ n) k = None) = (n k = None \\<and> m k = None)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Map.thy", "theory": "Map", "imports": ["List", "abbrevs"]}
+{"goal": "(xs @ ys = xs) = (ys = [])", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "n < length xs \\<Longrightarrow> x \\<in> set (xs[n := x])", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "(- a) ^ n = (- 1) ^ n * a ^ n", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Power.thy", "theory": "Power", "imports": ["Num"]}
+{"goal": "Bleast (set xs) P = (case filter P (sort xs) of\n    x#xs \\<Rightarrow> x |\n    [] \\<Rightarrow> abort_Bleast (set xs) P)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "(x \\<sqinter> y) \\<sqinter> z = x \\<sqinter> (y \\<sqinter> z)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Lattices.thy", "theory": "Lattices", "imports": ["Groups"]}
+{"goal": "{x. x = a \\<and> P x} = (if P a then {a} else {})", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "gcd a b dvd gcd c d \\<Longrightarrow> gcd c d dvd gcd a b \\<Longrightarrow> gcd a b = gcd c d", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\GCD.thy", "theory": "GCD", "imports": ["Groups_List", "Code_Numeral"]}
+{"goal": "\\<forall>x\\<in>S. symp (r x) \\<Longrightarrow> symp (\\<Sqinter>(r ` S))", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "i \\<le> j \\<Longrightarrow> i + k \\<le> j + k", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "0 < n \\<Longrightarrow> n - Suc i < n", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "(xs,xs) \\<in> listrel(r\\<^sup>*)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "(\\<And>x. x \\<in> set xs \\<longrightarrow> f x = g x) \\<Longrightarrow> map f xs = map g xs", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "Powp (\\<lambda>x. x \\<in> A) = (\\<lambda>x. x \\<in> Pow A)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "\\<lbrakk>(xs,ys) \\<in> listrel(r\\<^sup>*);  (ys,zs) \\<in> listrel(r\\<^sup>*)\\<rbrakk> \\<Longrightarrow> (xs,zs) \\<in> listrel(r\\<^sup>*)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "a \\<in> insert a B", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "nths (map f xs) I = map f (nths xs I)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "CHAR('a) > 0 \\<longleftrightarrow> (\\<exists>n>0. of_nat n = (0::'a))", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\GCD.thy", "theory": "GCD", "imports": ["Groups_List", "Code_Numeral"]}
+{"goal": "bij_betw ((+) a) A B \\<longleftrightarrow> (+) a ` A = B", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Fun.thy", "theory": "Fun", "imports": ["Set", "keywords", "functor", "thy_goal_defn"]}
+{"goal": "(\\<lambda>x. x - a) ` (s - t) = ((\\<lambda>x. x - a) ` s) - ((\\<lambda>x. x - a) ` t)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Fun.thy", "theory": "Fun", "imports": ["Set", "keywords", "functor", "thy_goal_defn"]}
+{"goal": "a ^ Suc 0 = a", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Power.thy", "theory": "Power", "imports": ["Num"]}
+{"goal": "sorted [m..<n]", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "(remdups x = []) = (x = [])", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "\\<lbrakk> sorted_wrt P xs; i < j; j < length xs \\<rbrakk> \\<Longrightarrow> P (xs ! i) (xs ! j)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "ys \\<in> set (List.n_lists n xs) \\<Longrightarrow> length ys = n", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "(x # xs, y # ys) \\<in> listrel1 r \\<longleftrightarrow>\n   (x,y) \\<in> r \\<and> xs = ys \\<or> x = y \\<and> (xs, ys) \\<in> listrel1 r", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "A - (- B) = A \\<inter> B", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "card A = Suc k", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Finite_Set.thy", "theory": "Finite_Set", "imports": ["Product_Type", "Sum_Type", "Fields", "Relation"]}
+{"goal": "(1 / a) ^ n = 1 / a ^ n", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Power.thy", "theory": "Power", "imports": ["Num"]}
+{"goal": "\\<exists>a. P a \\<Longrightarrow> (\\<And>x. P x \\<Longrightarrow> Q x) \\<Longrightarrow> Q (Least P)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Orderings.thy", "theory": "Orderings", "imports": ["HOL", "keywords", "print_orders", "diag"]}
+{"goal": "(a::'a::order) \\<ge> f b", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Orderings.thy", "theory": "Orderings", "imports": ["HOL", "keywords", "print_orders", "diag"]}
+{"goal": "f(x := f x) = f", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Fun.thy", "theory": "Fun", "imports": ["Set", "keywords", "functor", "thy_goal_defn"]}
+{"goal": "asymp_on A R \\<Longrightarrow> (\\<forall>y \\<in> A. y \\<noteq> x \\<longrightarrow> \\<not> R y x) \\<longleftrightarrow> (\\<forall>y. R y x \\<longrightarrow> y \\<notin> A)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Finite_Set.thy", "theory": "Finite_Set", "imports": ["Product_Type", "Sum_Type", "Fields", "Relation"]}
+{"goal": "set(rotate n xs) = set xs", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "antisym {x}", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "[i..<j] = (if i<j then i#[Suc i..<j] else [])", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "{} \\<in> Pow B", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "antimono f \\<longleftrightarrow> (\\<forall>x y. x \\<le> y \\<longrightarrow> f x \\<ge> f y)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Fun.thy", "theory": "Fun", "imports": ["Set", "keywords", "functor", "thy_goal_defn"]}
+{"goal": "length xs = length ys \\<Longrightarrow> map fst (zip xs ys) = xs", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "(of_int n = (0 :: 'a)) = (int CHAR('a) dvd n)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\GCD.thy", "theory": "GCD", "imports": ["Groups_List", "Code_Numeral"]}
+{"goal": "{a} = {b} \\<Longrightarrow> a = b", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "a \\<in> f -` {b} \\<longleftrightarrow> f a = b", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "bij_betw f X Y \\<Longrightarrow> bij_betw (map f) (lists X) (lists Y)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "Lcm (A \\<union> B) = lcm (Lcm A) (Lcm B)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\GCD.thy", "theory": "GCD", "imports": ["Groups_List", "Code_Numeral"]}
+{"goal": "disjnt S S \\<longleftrightarrow> S = {}", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "finite M \\<Longrightarrow> Gcd M = Gcd (M - {0})", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\GCD.thy", "theory": "GCD", "imports": ["Groups_List", "Code_Numeral"]}
+{"goal": "x \\<in> A \\<Longrightarrow> b = f x \\<Longrightarrow> b \\<in> f ` A", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "lexordp xs ys", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "rev (xs @ ys) = rev ys @ rev xs", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "bij (uminus :: 'a \\<Rightarrow> 'a::group_add)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Fun.thy", "theory": "Fun", "imports": ["Set", "keywords", "functor", "thy_goal_defn"]}
+{"goal": "A \\<subseteq> S \\<Longrightarrow> sorted_wrt (\\<prec>) (map f (sorted_key_list_of_set f A))", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "m \\<le> n \\<Longrightarrow> m \\<le> Suc n", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "f(x:=y) = f \\<longleftrightarrow> f x = y", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Fun.thy", "theory": "Fun", "imports": ["Set", "keywords", "functor", "thy_goal_defn"]}
+{"goal": "finite B \\<Longrightarrow> A < B \\<Longrightarrow> card A < card B", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Finite_Set.thy", "theory": "Finite_Set", "imports": ["Product_Type", "Sum_Type", "Fields", "Relation"]}
+{"goal": "min x top = x", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Orderings.thy", "theory": "Orderings", "imports": ["HOL", "keywords", "print_orders", "diag"]}
+{"goal": "(y = 0 \\<Longrightarrow> P) \\<Longrightarrow> (\\<And>nat. y = Suc nat \\<Longrightarrow> P) \\<Longrightarrow> P", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "(a - of_nat k) * (a gchoose k) = a * ((a - 1) gchoose k)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Binomial.thy", "theory": "Binomial", "imports": ["Presburger", "Factorial"]}
+{"goal": "b \\<notin> A", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Fun.thy", "theory": "Fun", "imports": ["Set", "keywords", "functor", "thy_goal_defn"]}
+{"goal": "single_valued r \\<Longrightarrow> single_valued s \\<Longrightarrow> single_valued (r O s)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "\\<lbrakk> P [] [];\n  \\<And>x xs. P (x#xs) [];\n  \\<And>y ys. P [] (y#ys);\n   \\<And>x xs y ys. P xs ys  \\<Longrightarrow> P (x#xs) (y#ys) \\<rbrakk>\n \\<Longrightarrow> P xs ys", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "\\<And>m. P m 0", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\GCD.thy", "theory": "GCD", "imports": ["Groups_List", "Code_Numeral"]}
+{"goal": "map fst (filter (\\<lambda>p. snd p \\<in> A) (zip xs [i..<i + length xs])) =\n   map fst (filter (\\<lambda>p. snd p + i \\<in> A) (zip xs [0..<length xs]))", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "{i<..<j::int} = set [i+1..j - 1]", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "list_all P xs \\<longleftrightarrow> (\\<forall>n < length xs. P (xs ! n))", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "x \\<le> y \\<longleftrightarrow> x \\<squnion> y = y", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Lattices.thy", "theory": "Lattices", "imports": ["Groups"]}
+{"goal": "n mod length xs = 0 \\<Longrightarrow> rotate n xs = xs", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "inj_on f A \\<Longrightarrow> f ` A \\<subseteq> B \\<Longrightarrow> inj_on g B \\<Longrightarrow> g ` B \\<subseteq> A \\<Longrightarrow> finite A \\<Longrightarrow> finite B\n    \\<Longrightarrow> card A = card B", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Finite_Set.thy", "theory": "Finite_Set", "imports": ["Product_Type", "Sum_Type", "Fields", "Relation"]}
+{"goal": "gcd x \\<bar>y\\<bar> = gcd x y", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\GCD.thy", "theory": "GCD", "imports": ["Groups_List", "Code_Numeral"]}
+{"goal": "List.extract P xs = None \\<longleftrightarrow> \\<not> (\\<exists> x\\<in>set xs. P x)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "Suc n choose n = Suc n", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Binomial.thy", "theory": "Binomial", "imports": ["Presburger", "Factorial"]}
+{"goal": "set (replicate (Suc n) x) = {x}", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "(filter P xs = xs) = (\\<forall>x\\<in>set xs. P x)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "(inv_image R f)\\<inverse> = inv_image (R\\<inverse>) f", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "a \\<in> {x. P x} \\<Longrightarrow> P a", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "(x,[]) \\<notin> lexord r", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "xs \\<noteq> [] \\<Longrightarrow> last (map f xs) = f (last xs)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "length xs \\<le> 1 \\<Longrightarrow> sorted_wrt P xs", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "(\\<lambda>x y. (x, y) \\<in> R) = (\\<lambda>x y. (x, y) \\<in> S) \\<longleftrightarrow> R = S", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "(\\<And>x y z. x \\<in> A \\<Longrightarrow> y \\<in> A \\<Longrightarrow> z \\<in> A \\<Longrightarrow> (x, y) \\<in> r \\<Longrightarrow> (y, z) \\<in> r \\<Longrightarrow> (x, z) \\<in> r) \\<Longrightarrow>\n  trans_on A r", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "\\<lbrakk>inj f; total r\\<rbrakk> \\<Longrightarrow> total (inv_image r f)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "m \\<le> Suc n \\<Longrightarrow> (m \\<le> n \\<Longrightarrow> R) \\<Longrightarrow> (m = Suc n \\<Longrightarrow> R) \\<Longrightarrow> R", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "x ^ numeral n = x * x ^ pred_numeral n", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Power.thy", "theory": "Power", "imports": ["Num"]}
+{"goal": "asymp_on A (>)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "xs = [] \\<longleftrightarrow> null xs", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "coprime (prod_list xs) a", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\GCD.thy", "theory": "GCD", "imports": ["Groups_List", "Code_Numeral"]}
+{"goal": "of_nat c = (0 :: 'a)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\GCD.thy", "theory": "GCD", "imports": ["Groups_List", "Code_Numeral"]}
+{"goal": "n < length xs \\<Longrightarrow> hd(drop n xs) = xs!n", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "x \\<le> y \\<Longrightarrow> x \\<squnion> y = y", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Lattices.thy", "theory": "Lattices", "imports": ["Groups"]}
+{"goal": "finite A \\<Longrightarrow> B \\<subseteq> f ` A \\<Longrightarrow> card B \\<le> card A", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Finite_Set.thy", "theory": "Finite_Set", "imports": ["Product_Type", "Sum_Type", "Fields", "Relation"]}
+{"goal": "0 < n \\<Longrightarrow> n = Suc(n - 1)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "trans_on A r \\<Longrightarrow> asym_on A r \\<longleftrightarrow> irrefl_on A r", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "n \\<noteq> Suc n", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "asymp_on A R \\<Longrightarrow> (\\<forall>y \\<in> A. y \\<noteq> x \\<longrightarrow> \\<not> R x y) \\<longleftrightarrow> (\\<forall>y. R x y \\<longrightarrow> y \\<notin> A)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Finite_Set.thy", "theory": "Finite_Set", "imports": ["Product_Type", "Sum_Type", "Fields", "Relation"]}
+{"goal": "sym (Id_on A)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "zip (map f xs) (map g ys) = map (\\<lambda> (x, y). (f x, g y)) (zip xs ys)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "inj_on f A \\<Longrightarrow> card (f ` A) = card A", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Finite_Set.thy", "theory": "Finite_Set", "imports": ["Product_Type", "Sum_Type", "Fields", "Relation"]}
+{"goal": "card {i::nat. i < n} = n", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Finite_Set.thy", "theory": "Finite_Set", "imports": ["Product_Type", "Sum_Type", "Fields", "Relation"]}
+{"goal": "(f ^^ 0) x = x", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "x \\<in> set xs \\<Longrightarrow> y \\<le> f x \\<Longrightarrow> y \\<le> size_list f xs", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "(rel_set A ===> rel_set (list_all2 A)) lists lists", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "graph (m(k := None)) = {e \\<in> graph m. fst e \\<noteq> k}", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Map.thy", "theory": "Map", "imports": ["List", "abbrevs"]}
+{"goal": "gcd (a * c) b = gcd a b", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\GCD.thy", "theory": "GCD", "imports": ["Groups_List", "Code_Numeral"]}
+{"goal": "card A \\<le> n", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Finite_Set.thy", "theory": "Finite_Set", "imports": ["Product_Type", "Sum_Type", "Fields", "Relation"]}
+{"goal": "\\<lbrakk>distinct(map fst xys); (x,y) \\<in> set xys\\<rbrakk> \\<Longrightarrow> map_of xys x = Some y", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Map.thy", "theory": "Map", "imports": ["List", "abbrevs"]}
+{"goal": "\\<And>x y::'a::linorder. x < y \\<Longrightarrow> f x \\<noteq> f y", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Fun.thy", "theory": "Fun", "imports": ["Set", "keywords", "functor", "thy_goal_defn"]}
+{"goal": "Lcm K \\<ge> 0", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\GCD.thy", "theory": "GCD", "imports": ["Groups_List", "Code_Numeral"]}
+{"goal": "a \\<circ> b = c \\<Longrightarrow> a (b v) = c v", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Fun.thy", "theory": "Fun", "imports": ["Set", "keywords", "functor", "thy_goal_defn"]}
+{"goal": "0 \\<in> \\<nat>", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "a \\<circ> b = c \\<circ> d \\<Longrightarrow> a (b v) = c (d v)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Fun.thy", "theory": "Fun", "imports": ["Set", "keywords", "functor", "thy_goal_defn"]}
+{"goal": "1 < a \\<Longrightarrow> 1 < a ^ Suc n", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Power.thy", "theory": "Power", "imports": ["Num"]}
+{"goal": "(length xs = Suc n) = (\\<exists>y ys. xs = y # ys \\<and> length ys = n)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "rotate n (rev xs) = rev(rotate (length xs - (n mod length xs)) xs)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "a dvd c \\<Longrightarrow> gcd a b dvd c", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\GCD.thy", "theory": "GCD", "imports": ["Groups_List", "Code_Numeral"]}
+{"goal": "'a \\<Rightarrow> 'b::wellorder", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "map f xs = map f ys", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "P (a - b) \\<longleftrightarrow> \\<not> (a < b \\<and> \\<not> P 0 \\<or> (\\<exists>d. a = b + d \\<and> \\<not> P d))", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "of_nat = id", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "insert x A \\<subseteq> S", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Finite_Set.thy", "theory": "Finite_Set", "imports": ["Product_Type", "Sum_Type", "Fields", "Relation"]}
+{"goal": "case_option g h (map_option f x) = case_option g (h \\<circ> f) x", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Option.thy", "theory": "Option", "imports": ["Lifting"]}
+{"goal": "surj f \\<Longrightarrow> surj g \\<Longrightarrow> surj (g \\<circ> f)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Fun.thy", "theory": "Fun", "imports": ["Set", "keywords", "functor", "thy_goal_defn"]}
+{"goal": "xs \\<noteq> [] \\<Longrightarrow> arg_min_list f xs \\<in> set xs", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "P \\<le> Q \\<Longrightarrow> P x \\<Longrightarrow> Q x", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Orderings.thy", "theory": "Orderings", "imports": ["HOL", "keywords", "print_orders", "diag"]}
+{"goal": "A \\<inter> C - B \\<inter> C = A \\<inter> C - B", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "min n 0 = 0", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "m a = Some b \\<Longrightarrow> a \\<in> dom m", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Map.thy", "theory": "Map", "imports": ["List", "abbrevs"]}
+{"goal": "zip (replicate n x) ys = map (Pair x) (take n ys)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "concat(map (%x. [f x]) xs) = map f xs", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "distinct xs", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Groups_List.thy", "theory": "Groups_List", "imports": ["List"]}
+{"goal": "(- x) ^ numeral (Num.Bit1 k) = - (x ^ numeral (Num.Bit1 k))", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Power.thy", "theory": "Power", "imports": ["Num"]}
+{"goal": "asymp_on A R \\<Longrightarrow> x \\<in> A \\<Longrightarrow> y \\<in> A \\<Longrightarrow> R x y \\<Longrightarrow> \\<not> R y x", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "zip xs (map f ys) = map (\\<lambda>(x, y). (x, f y)) (zip xs ys)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "(xs @ ys = xs @ zs) = (ys = zs)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "filter P (map f xs) = map f (filter (P \\<circ> f) xs)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "length (enumerate n xs) = length xs", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "is_unit a \\<Longrightarrow> lcm b (c div a) = lcm b c", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\GCD.thy", "theory": "GCD", "imports": ["Groups_List", "Code_Numeral"]}
+{"goal": "b = f x \\<Longrightarrow> b \\<in> range f", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "a < b \\<Longrightarrow> f b = c \\<Longrightarrow>\n  (!!x y. x < y \\<Longrightarrow> f x < f y) \\<Longrightarrow> f a < c", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Orderings.thy", "theory": "Orderings", "imports": ["HOL", "keywords", "print_orders", "diag"]}
+{"goal": "n < m \\<Longrightarrow> drop m (xs[n := x]) = drop m xs", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "(x,y) \\<in> lex r = ((x,y) \\<in> lexord r \\<and> length x = length y)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "(x, y) \\<in> inv_image r f \\<longleftrightarrow> (f x, f y) \\<in> r", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "R OO (S \\<squnion> T) = R OO S \\<squnion> R OO T", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "inj f \\<Longrightarrow> f x = f y \\<Longrightarrow> x = y", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Fun.thy", "theory": "Fun", "imports": ["Set", "keywords", "functor", "thy_goal_defn"]}
+{"goal": "(a gchoose k) * a = of_nat k * (a gchoose k) + of_nat (Suc k) * (a gchoose (Suc k))", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Binomial.thy", "theory": "Binomial", "imports": ["Presburger", "Factorial"]}
+{"goal": "\\<lbrakk> (x, y) \\<in> lexord r; (y, z) \\<in> lexord r; trans r \\<rbrakk> \\<Longrightarrow> (x, z) \\<in> lexord r", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "(\\<And>x y. f x y = f y x) \\<Longrightarrow> (\\<And>x y z. f (f x y) z = f x (f y z)) \\<Longrightarrow> \n     combine_options f y (combine_options f x z) =\n     combine_options f x (combine_options f y z)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Option.thy", "theory": "Option", "imports": ["Lifting"]}
+{"goal": "k + m \\<le> k + n \\<longleftrightarrow> m \\<le> n", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "inj_on f A \\<Longrightarrow> y \\<notin> f ` A \\<Longrightarrow> inj_on (f(x := y)) A", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Fun.thy", "theory": "Fun", "imports": ["Set", "keywords", "functor", "thy_goal_defn"]}
+{"goal": "inj_on f B \\<Longrightarrow> A \\<subset> B \\<Longrightarrow> f ` A \\<subset> f ` B", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Fun.thy", "theory": "Fun", "imports": ["Set", "keywords", "functor", "thy_goal_defn"]}
+{"goal": "f \\<subseteq>\\<^sub>m g \\<Longrightarrow> g++f = g", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Map.thy", "theory": "Map", "imports": ["List", "abbrevs"]}
+{"goal": "a \\<squnion> b \\<le> x \\<Longrightarrow> (a \\<le> x \\<Longrightarrow> b \\<le> x \\<Longrightarrow> P) \\<Longrightarrow> P", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Lattices.thy", "theory": "Lattices", "imports": ["Groups"]}
+{"goal": "((m(a\\<mapsto>b)) x = Some y) = (x = a \\<and> b = y \\<or> x \\<noteq> a \\<and> m x = Some y)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Map.thy", "theory": "Map", "imports": ["List", "abbrevs"]}
+{"goal": "A = {} \\<Longrightarrow> a \\<notin> A", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "gcd a b dvd lcm a b", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\GCD.thy", "theory": "GCD", "imports": ["Groups_List", "Code_Numeral"]}
+{"goal": "i \\<le> j \\<Longrightarrow> j \\<le> k \\<Longrightarrow> [i..k] = [i..j-1] @ [j..k]", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "a \\<circ> b = id \\<circ> c \\<Longrightarrow> a (b v) = c v", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Fun.thy", "theory": "Fun", "imports": ["Set", "keywords", "functor", "thy_goal_defn"]}
+{"goal": "rev (map f xs) = map f (rev xs)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "remdups_adj (xs @ y # ys) = remdups_adj (xs @ [y]) @ remdups_adj (dropWhile (\\<lambda>x. x = y) ys)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "butlast(xs[k:=x]) =\n  (if k = size xs - 1 then butlast xs else (butlast xs)[k:=x])", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "gcd a (b * c) = gcd a b", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\GCD.thy", "theory": "GCD", "imports": ["Groups_List", "Code_Numeral"]}
+{"goal": "\\<exists>x\\<in>f ` A. P x \\<Longrightarrow> \\<exists>x\\<in>A. P (f x)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "Suc m - Suc n = m - n", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "(\\<And>x. R x x) \\<Longrightarrow> reflp R", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "j < length (takeWhile P xs) \\<Longrightarrow> takeWhile P xs ! j = xs ! j", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "(k + m) - (k + n) = m - n", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "k < (LEAST x. P x) \\<Longrightarrow> \\<not> P k", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Orderings.thy", "theory": "Orderings", "imports": ["HOL", "keywords", "print_orders", "diag"]}
+{"goal": "\\<lbrakk> m x = Some y; inj_on m (dom m); z \\<notin> ran m \\<rbrakk> \\<Longrightarrow> ran(m(x := Some z)) = ran m - {y} \\<union> {z}", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Map.thy", "theory": "Map", "imports": ["List", "abbrevs"]}
+{"goal": "a gchoose k = (- 1) ^ k * pochhammer (- a) k / fact k", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Binomial.thy", "theory": "Binomial", "imports": ["Presburger", "Factorial"]}
+{"goal": "x dvd y \\<Longrightarrow> m \\<ge> n \\<Longrightarrow> x ^ n dvd y ^ m", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Power.thy", "theory": "Power", "imports": ["Num"]}
+{"goal": "\\<not> m < n \\<longleftrightarrow> n < Suc m", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "i < length xs \\<Longrightarrow> xs = take i xs @ xs!i # drop (Suc i) xs", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "a^numeral m * (a^numeral n * b) = a^numeral (m + n) * b", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Power.thy", "theory": "Power", "imports": ["Num"]}
+{"goal": "inj_on f (g ` A) \\<Longrightarrow> inj_on g A \\<Longrightarrow> x \\<in> f ` g ` A \\<Longrightarrow>\n    the_inv_into A (f \\<circ> g) x = (the_inv_into A g \\<circ> the_inv_into (g ` A) f) x", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Fun.thy", "theory": "Fun", "imports": ["Set", "keywords", "functor", "thy_goal_defn"]}
+{"goal": "is_unit a \\<Longrightarrow> gcd b (c * a) = gcd b c", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\GCD.thy", "theory": "GCD", "imports": ["Groups_List", "Code_Numeral"]}
+{"goal": "f -` {} = {}", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "strict_mono f \\<Longrightarrow> inj_on f A", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Fun.thy", "theory": "Fun", "imports": ["Set", "keywords", "functor", "thy_goal_defn"]}
+{"goal": "strict_mono_on A f \\<longleftrightarrow> (\\<forall>r s. r \\<in> A \\<and> s \\<in> A \\<and> r < s \\<longrightarrow> f r < f s)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Fun.thy", "theory": "Fun", "imports": ["Set", "keywords", "functor", "thy_goal_defn"]}
+{"goal": "single_valued r \\<Longrightarrow> (x, y) \\<in> r \\<Longrightarrow> (x, z) \\<in> r \\<Longrightarrow> y = z", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "A \\<union> (A \\<union> B) = A \\<union> B", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "f ` (f -` A) = A \\<inter> range f", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "(x \\<in> set xs) = (\\<exists>i < length xs. xs!i = x)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "hd(rev xs) = last xs", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "P k \\<Longrightarrow> (\\<And>n. P (Suc n) \\<Longrightarrow> P n) \\<Longrightarrow> P (k - i)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "class.semilattice_inf sup greater_eq greater", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Lattices.thy", "theory": "Lattices", "imports": ["Groups"]}
+{"goal": "asym_on A r \\<Longrightarrow> irrefl_on A r", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "map Suc [m..<n] = [Suc m..<Suc n]", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "nat \\<Rightarrow> ('b::ordered_comm_monoid_add)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Groups_List.thy", "theory": "Groups_List", "imports": ["List"]}
+{"goal": "0 \\<le> a ^ (2 * n)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Power.thy", "theory": "Power", "imports": ["Num"]}
+{"goal": "a \\<noteq> b \\<Longrightarrow> a \\<le> b \\<Longrightarrow> a < b", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Orderings.thy", "theory": "Orderings", "imports": ["HOL", "keywords", "print_orders", "diag"]}
+{"goal": "length (filter P xs) \\<le> length xs", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "t(k\\<mapsto>x) \\<noteq> empty", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Map.thy", "theory": "Map", "imports": ["List", "abbrevs"]}
+{"goal": "{s. P} = (if P then UNIV else {})", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "(rev xs = [x]) = (xs = [x])", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "finite A \\<Longrightarrow> finite B \\<Longrightarrow> A \\<inter> B = {} \\<Longrightarrow> card (A \\<union> B) = card A + card B", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Finite_Set.thy", "theory": "Finite_Set", "imports": ["Product_Type", "Sum_Type", "Fields", "Relation"]}
+{"goal": "bij f \\<Longrightarrow> f ` (- A) = - (f ` A)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Fun.thy", "theory": "Fun", "imports": ["Set", "keywords", "functor", "thy_goal_defn"]}
+{"goal": "a \\<le> b \\<Longrightarrow> a \\<noteq> b \\<Longrightarrow> a < b", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Orderings.thy", "theory": "Orderings", "imports": ["HOL", "keywords", "print_orders", "diag"]}
+{"goal": "x \\<notin> A \\<Longrightarrow> x \\<notin> B \\<Longrightarrow> insert x A = insert x B \\<longleftrightarrow> A = B", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "(xs @ ys) [n:= x] =\n  (if n < length xs then xs[n:= x] @ ys else xs @ (ys [n-length xs:= x]))", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "comp_fun_idem insert", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Finite_Set.thy", "theory": "Finite_Set", "imports": ["Product_Type", "Sum_Type", "Fields", "Relation"]}
+{"goal": "Suc k * (Suc n choose Suc k) = Suc n * (n choose k)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Binomial.thy", "theory": "Binomial", "imports": ["Presburger", "Factorial"]}
+{"goal": "List.coset xs \\<union> A = List.coset (List.filter (\\<lambda>x. x \\<notin> A) xs)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "is_unit a \\<Longrightarrow> lcm (b div a) c = lcm b c", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\GCD.thy", "theory": "GCD", "imports": ["Groups_List", "Code_Numeral"]}
+{"goal": "\\<And>a b. a \\<^bold>\\<le> b \\<longleftrightarrow> a \\<^bold>< b \\<or> a = b", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Orderings.thy", "theory": "Orderings", "imports": ["HOL", "keywords", "print_orders", "diag"]}
+{"goal": "\\<forall>(x, y) \\<in> set (zip xs ys). length x = length y \\<Longrightarrow> length xs = length ys \\<Longrightarrow> (concat xs = concat ys) = (xs = ys)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "{x. P x \\<or> Q x} = {x. P x} \\<union> {x. Q x}", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "single_valuedp (\\<lambda>x y. (x, y) \\<in> r) \\<longleftrightarrow> single_valued r", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "xs = [] \\<Longrightarrow> n = 0", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "n < m \\<Longrightarrow> m \\<noteq> n", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "refl_on A r \\<Longrightarrow> refl_on B s \\<Longrightarrow> refl_on (A \\<inter> B) (r \\<inter> s)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "sorted (map f xs) \\<Longrightarrow> sorted (map f (remove1 x xs))", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "Suc n \\<le> m' \\<Longrightarrow> \\<exists>m. m' = Suc m", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "(a + 1) gchoose (Suc k) = (a gchoose k) + (a gchoose (Suc k))", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Binomial.thy", "theory": "Binomial", "imports": ["Presburger", "Factorial"]}
+{"goal": "A - B \\<subseteq> A", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "A \\<inter> B = {x. x \\<in> A \\<and> x \\<in> B}", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "0 \\<le> a \\<Longrightarrow> a ^ n < 1 \\<longleftrightarrow> (n > 0 \\<and> a < 1)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Power.thy", "theory": "Power", "imports": ["Num"]}
+{"goal": "Lcm\\<^sub>f\\<^sub>i\\<^sub>n (image (times b) A) = normalize (b * Lcm\\<^sub>f\\<^sub>i\\<^sub>n A)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\GCD.thy", "theory": "GCD", "imports": ["Groups_List", "Code_Numeral"]}
+{"goal": "Suc n = 1 + n", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "finite r \\<Longrightarrow> finite (Range r)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Finite_Set.thy", "theory": "Finite_Set", "imports": ["Product_Type", "Sum_Type", "Fields", "Relation"]}
+{"goal": "ys \\<noteq> [] \\<Longrightarrow> tl (remdups_adj ys) = remdups_adj (dropWhile (\\<lambda>x. x = hd ys) (tl ys))", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "k * m < k * n \\<longleftrightarrow> 0 < k \\<and> m < n", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "m < Suc n \\<longleftrightarrow> m < n \\<or> m = n", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "b dvd gcd_list xs \\<longleftrightarrow> (\\<forall>a\\<in>set xs. b dvd a)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\GCD.thy", "theory": "GCD", "imports": ["Groups_List", "Code_Numeral"]}
+{"goal": "sorted (map f xs) \\<Longrightarrow> sorted (map f (filter P xs))", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "0 = lcm a b \\<longleftrightarrow> a = 0 \\<or> b = 0", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\GCD.thy", "theory": "GCD", "imports": ["Groups_List", "Code_Numeral"]}
+{"goal": "range g \\<subseteq> S \\<Longrightarrow> comp_fun_commute_on R (f \\<circ> g)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Finite_Set.thy", "theory": "Finite_Set", "imports": ["Product_Type", "Sum_Type", "Fields", "Relation"]}
+{"goal": "dropWhile P xs = drop (length (takeWhile P xs)) xs", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "length (remdups_adj xs) \\<le> length xs", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "A \\<subseteq> S \\<Longrightarrow> fold_graph f z A y \\<Longrightarrow> fold f z A = y", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Finite_Set.thy", "theory": "Finite_Set", "imports": ["Product_Type", "Sum_Type", "Fields", "Relation"]}
+{"goal": "\\<lbrakk> distinct xs; i < length xs; j < length xs \\<rbrakk> \\<Longrightarrow> (xs!i = xs!j) = (i = j)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "b \\<^bold>\\<le> a \\<longleftrightarrow> a \\<^bold>* b = b", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Lattices.thy", "theory": "Lattices", "imports": ["Groups"]}
+{"goal": "numeral i ^ n < of_nat x \\<longleftrightarrow> numeral i ^ n < x", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Power.thy", "theory": "Power", "imports": ["Num"]}
+{"goal": "map2 h (map f xs) (map g xs) = map (\\<lambda>x. h (f x) (g x)) xs", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "(of_nat b) ^ w = of_nat x \\<longleftrightarrow> b ^ w = x", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Power.thy", "theory": "Power", "imports": ["Num"]}
+{"goal": "inj_on f A \\<Longrightarrow> x \\<in> f ` A \\<Longrightarrow> A \\<subseteq> B \\<Longrightarrow> the_inv_into A f x \\<in> B", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Fun.thy", "theory": "Fun", "imports": ["Set", "keywords", "functor", "thy_goal_defn"]}
+{"goal": "distinct xs \\<Longrightarrow> remdups xs = xs", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "n \\<noteq> 0 \\<longleftrightarrow> 0 < n", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "UNIV \\<noteq> {}", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "(\\<And>x y. f x y = f y x) \\<Longrightarrow> combine_options f x y = combine_options f y x", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Option.thy", "theory": "Option", "imports": ["Lifting"]}
+{"goal": "R O {} = {}", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "coprime a (\\<Prod>i\\<in>A. f i)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\GCD.thy", "theory": "GCD", "imports": ["Groups_List", "Code_Numeral"]}
+{"goal": "list_all2 P xs ys \\<longleftrightarrow> length xs = length ys \\<and> (\\<forall>(x, y) \\<in> set (zip xs ys). P x y)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "normalize c * lcm a b = lcm (c * a) (c * b)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\GCD.thy", "theory": "GCD", "imports": ["Groups_List", "Code_Numeral"]}
+{"goal": "nat \\<Rightarrow> nat \\<Rightarrow> bool", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\GCD.thy", "theory": "GCD", "imports": ["Groups_List", "Code_Numeral"]}
+{"goal": "\\<lbrakk> ys \\<in> set (subseqs xs); distinct xs \\<rbrakk> \\<Longrightarrow> distinct ys", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "finite (insert a A) \\<longleftrightarrow> finite A", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Finite_Set.thy", "theory": "Finite_Set", "imports": ["Product_Type", "Sum_Type", "Fields", "Relation"]}
+{"goal": "n > 0 \\<Longrightarrow> m dvd n \\<Longrightarrow> m > 0", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\GCD.thy", "theory": "GCD", "imports": ["Groups_List", "Code_Numeral"]}
+{"goal": "\\<lbrakk>disjnt X Y; Z \\<subseteq> X\\<rbrakk> \\<Longrightarrow> disjnt Z Y", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "(\\<And>x y. x \\<in> set xs \\<Longrightarrow> y \\<in> set xs \\<Longrightarrow> f y \\<circ> f x = f x \\<circ> f y)\n  \\<Longrightarrow> fold f (rev xs) = fold f xs", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "X \\<subseteq> set xs \\<Longrightarrow> X \\<in> set ` set (subseqs xs)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "trans r \\<Longrightarrow> trans (inv_image r f)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "transp (\\<lambda>x y. False)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "(\\<And>x. x \\<in> set xs \\<Longrightarrow> f x = x) \\<Longrightarrow> map f xs = xs", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "UNIV \\<inter> B = B", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "coprime (a - 1) a", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\GCD.thy", "theory": "GCD", "imports": ["Groups_List", "Code_Numeral"]}
+{"goal": "Set.bind A (\\<lambda>x. {f x}) = f ` A", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "\\<lbrakk>strict_mono_on A f; r \\<in> A; s \\<in> A; r < s\\<rbrakk> \\<Longrightarrow> f r < f s", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Fun.thy", "theory": "Fun", "imports": ["Set", "keywords", "functor", "thy_goal_defn"]}
+{"goal": "distinct xs \\<Longrightarrow> distinct(remove1 x xs)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "fold f z A = fold g z A", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Finite_Set.thy", "theory": "Finite_Set", "imports": ["Product_Type", "Sum_Type", "Fields", "Relation"]}
+{"goal": "wf(listrel1 r) = wf r", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "\\<bottom> \\<squnion> x = x", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Lattices.thy", "theory": "Lattices", "imports": ["Groups"]}
+{"goal": "(\\<Sum>x\\<leftarrow>xs. c * f x) = c * (\\<Sum>x\\<leftarrow>xs. f x)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Groups_List.thy", "theory": "Groups_List", "imports": ["List"]}
+{"goal": "lexordp_eq [] ys = True", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "upto_aux i j js = (if j<i then js else upto_aux i (j - 1) (j#js))", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "(takeWhile P xs = xs) = (\\<forall>x \\<in> set xs. P x)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "inf = (min :: 'a::{semilattice_inf,linorder} \\<Rightarrow> 'a \\<Rightarrow> 'a)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Lattices.thy", "theory": "Lattices", "imports": ["Groups"]}
+{"goal": "x \\<squnion> y = \\<bottom> \\<longleftrightarrow> x = \\<bottom> \\<and> y = \\<bottom>", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Lattices.thy", "theory": "Lattices", "imports": ["Groups"]}
+{"goal": "finite {n::nat. n < k}", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Finite_Set.thy", "theory": "Finite_Set", "imports": ["Product_Type", "Sum_Type", "Fields", "Relation"]}
+{"goal": "a ^ (m * n) = (a ^ m) ^ n", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Power.thy", "theory": "Power", "imports": ["Num"]}
+{"goal": "set.F g (set xs) = list.F (map g (remdups xs))", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Groups_List.thy", "theory": "Groups_List", "imports": ["List"]}
+{"goal": "rotate (Suc n) xs = rotate1(rotate n xs)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "List.product xs ys = concat (map (\\<lambda>x. map (\\<lambda>y. (x,y)) ys) xs)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "xs [i := x, i := y] = xs [i := y]", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "A \\<subseteq> C \\<Longrightarrow> D \\<subseteq> B \\<Longrightarrow> A - B \\<subseteq> C - D", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "[][i := y] = []", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "\\<And>x y z. x \\<in> set xs \\<Longrightarrow> y \\<in> set xs \\<Longrightarrow> z \\<in> set xs \\<Longrightarrow>\n                     P x y \\<Longrightarrow> P y z \\<Longrightarrow> P x z", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "(\\<not> a < b) \\<longleftrightarrow> (\\<not> a \\<le> b) \\<or> a = b", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Orderings.thy", "theory": "Orderings", "imports": ["HOL", "keywords", "print_orders", "diag"]}
+{"goal": "map_of xs k = Some y \\<Longrightarrow> (k, y) \\<in> set xs", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Map.thy", "theory": "Map", "imports": ["List", "abbrevs"]}
+{"goal": "length xs \\<le> 1 \\<Longrightarrow> rotate1 xs = xs", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "a ^ n < b ^ n", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Power.thy", "theory": "Power", "imports": ["Num"]}
+{"goal": "c \\<in> A \\<Longrightarrow> c \\<in> A \\<union> B", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "\\<lbrakk> \\<And>x. x \\<in> set xs \\<Longrightarrow> Q x;  P s;  \\<And>x s. Q x \\<Longrightarrow> P s \\<Longrightarrow> P (f x s) \\<rbrakk>\n  \\<Longrightarrow> P (fold f xs s)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "\\<exists>x\\<in>I. finite (A x) \\<Longrightarrow> finite (\\<Inter>x\\<in>I. A x)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Finite_Set.thy", "theory": "Finite_Set", "imports": ["Product_Type", "Sum_Type", "Fields", "Relation"]}
+{"goal": "Domain (A \\<union> B) = Domain A \\<union> Domain B", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "map f (concat xs) = concat (map (map f) xs)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "insert a A \\<inter> insert a B = insert a (A \\<inter> B)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "i \\<le> j \\<Longrightarrow> i * k \\<le> j * k", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "(SIGMA x:A. B x) `` X = (\\<Union>x\\<in>X \\<inter> A. B x)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "fold_graph f z A x \\<and> x \\<in> B", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Finite_Set.thy", "theory": "Finite_Set", "imports": ["Product_Type", "Sum_Type", "Fields", "Relation"]}
+{"goal": "'a::linorder \\<Rightarrow> 'b::linorder", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Fun.thy", "theory": "Fun", "imports": ["Set", "keywords", "functor", "thy_goal_defn"]}
+{"goal": "\\<nat> \\<noteq> {}", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "distinct (sort_key f xs) = distinct xs", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "drop n (x # xs) = (if n = 0 then x # xs else drop (n - 1) xs)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "asymp_on A R \\<Longrightarrow> antisymp_on A R", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "(\\<exists>!x\\<in>X. P x) \\<longleftrightarrow> (\\<exists>x\\<in>X. P x) \\<and> (\\<forall>x\\<in>X. \\<forall>y\\<in>X. P x \\<longrightarrow> P y \\<longrightarrow> x = y)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Set.thy", "theory": "Set", "imports": ["Lattices", "Boolean_Algebras"]}
+{"goal": "sorted xs \\<Longrightarrow> sort xs = xs", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "m \\<le> n \\<Longrightarrow> mono f \\<Longrightarrow> (f ^^ m) \\<bottom> \\<le> (f ^^ n) \\<bottom>", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "map_option f \\<circ> m(a\\<mapsto>b) = (map_option f \\<circ> m)(a\\<mapsto>f b)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Map.thy", "theory": "Map", "imports": ["List", "abbrevs"]}
+{"goal": "mono f \\<Longrightarrow> f (A \\<inter> B) \\<subseteq> f A \\<inter> f B", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Fun.thy", "theory": "Fun", "imports": ["Set", "keywords", "functor", "thy_goal_defn"]}
+{"goal": "distinct xs \\<Longrightarrow> remove1 x xs = removeAll x xs", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "k \\<le> j \\<Longrightarrow> (i + j) - k = i + (j - k)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Nat.thy", "theory": "Nat", "imports": ["Inductive", "Typedef", "Fun", "Rings"]}
+{"goal": "CHAR('a) = 0 \\<longleftrightarrow> (\\<forall>n>0. of_nat n \\<noteq> (0::'a))", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\GCD.thy", "theory": "GCD", "imports": ["Groups_List", "Code_Numeral"]}
+{"goal": "y \\<in> set (x # xs) \\<Longrightarrow> y=x \\<or> y \\<in> set xs", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "comp_fun_idem Set.remove", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Finite_Set.thy", "theory": "Finite_Set", "imports": ["Product_Type", "Sum_Type", "Fields", "Relation"]}
+{"goal": "refl_on A r \\<longleftrightarrow> (\\<forall>(x, y) \\<in> r. x \\<in> A \\<and> y \\<in> A) \\<and> (\\<forall>x \\<in> A. (x, x) \\<in> r)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "sorted (map f xs) \\<Longrightarrow> sort_key f xs = xs", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "n choose k > 0 \\<longleftrightarrow> k \\<le> n", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Binomial.thy", "theory": "Binomial", "imports": ["Presburger", "Factorial"]}
+{"goal": "m([] [\\<mapsto>] bs) = m", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Map.thy", "theory": "Map", "imports": ["List", "abbrevs"]}
+{"goal": "(empty = f++g) \\<longleftrightarrow> f = empty \\<and> g = empty", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Map.thy", "theory": "Map", "imports": ["List", "abbrevs"]}
+{"goal": "a < 0 \\<Longrightarrow> a ^ Suc (2 * n) < 0", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Power.thy", "theory": "Power", "imports": ["Num"]}
+{"goal": "sym_on A r \\<Longrightarrow> B \\<subseteq> A \\<Longrightarrow> sym_on B r", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "transp_on A (>)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Relation.thy", "theory": "Relation", "imports": ["Product_Type", "Sum_Type", "Fields"]}
+{"goal": "(- 1) ^ Suc (2*n) = -1", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Power.thy", "theory": "Power", "imports": ["Num"]}
+{"goal": "(\\<And>x. x \\<in> set xs \\<Longrightarrow> 0 \\<le> x) \\<Longrightarrow> sum_list xs = 0 \\<longleftrightarrow> (\\<forall>x\\<in> set xs. x = 0)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Groups_List.thy", "theory": "Groups_List", "imports": ["List"]}
+{"goal": "Suc i < length (remdups_adj xs) \\<Longrightarrow> remdups_adj xs ! i \\<noteq> remdups_adj xs ! Suc i", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "sorted [m..n]", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
+{"goal": "Set.bind (f ` A) g = Set.bind A (g \\<circ> f)", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Fun.thy", "theory": "Fun", "imports": ["Set", "keywords", "functor", "thy_goal_defn"]}
+{"goal": "numeral (Num.pow k l) = numeral k ^ numeral l", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\Power.thy", "theory": "Power", "imports": ["Num"]}
+{"goal": "a = b \\<Longrightarrow> xs = ys \\<Longrightarrow> (\\<And>x. x \\<in> set xs \\<Longrightarrow> f x = g x)\n    \\<Longrightarrow> fold f xs a = fold g ys b", "file": "E:\\3806ICT\\Isabelle2025\\src\\HOL\\List.thy", "theory": "List", "imports": ["Sledgehammer", "Lifting_Set"]}
